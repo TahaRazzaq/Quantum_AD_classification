@@ -1,0 +1,326 @@
+code,new_column_name,region,measure,unit,freesurfer_file,official_description
+ST1SV,Brainstem - Volume (ST1SV),Brainstem,Subcortical Volume,mm3,aseg.stats,Subcortical Volume (aseg.stats) of Brainstem
+ST2SV,Corpus Callosum Anterior - Volume (ST2SV),Corpus Callosum Anterior,Subcortical Volume,mm3,aseg.stats,Subcortical Volume (aseg.stats) of CorpusCallosumAnterior
+ST3SV,Corpus Callosum Central - Volume (ST3SV),Corpus Callosum Central,Subcortical Volume,mm3,aseg.stats,Subcortical Volume (aseg.stats) of CorpusCallosumCentral
+ST4SV,Corpus Callosum Mid Anterior - Volume (ST4SV),Corpus Callosum Mid Anterior,Subcortical Volume,mm3,aseg.stats,Subcortical Volume (aseg.stats) of CorpusCallosumMidAnterior
+ST5SV,Corpus Callosum Mid Posterior - Volume (ST5SV),Corpus Callosum Mid Posterior,Subcortical Volume,mm3,aseg.stats,Subcortical Volume (aseg.stats) of CorpusCallosumMidPosterior
+ST6SV,Corpus Callosum Posterior - Volume (ST6SV),Corpus Callosum Posterior,Subcortical Volume,mm3,aseg.stats,Subcortical Volume (aseg.stats) of CorpusCallosumPosterior
+ST7SV,CSF - Volume (ST7SV),CSF,Subcortical Volume,mm3,aseg.stats,Subcortical Volume (aseg.stats) of Csf
+ST8SV,Fifth Ventricle - Volume (ST8SV),Fifth Ventricle,Subcortical Volume,mm3,aseg.stats,Subcortical Volume (aseg.stats) of FifthVentricle
+ST9SV,Fourth Ventricle - Volume (ST9SV),Fourth Ventricle,Subcortical Volume,mm3,aseg.stats,Subcortical Volume (aseg.stats) of FourthVentricle
+ST10CV,Intracranial Volume (ST10CV),Intracranial Volume,Cortical Volume,mm3,aparc.stats,Cortical Volume (aparc.stats) of Icv
+ST11SV,Left Accumbens Area - Volume (ST11SV),Left Accumbens Area,Subcortical Volume,mm3,aseg.stats,Subcortical Volume (aseg.stats) of LeftAccumbensArea
+ST12SV,Left Amygdala - Volume (ST12SV),Left Amygdala,Subcortical Volume,mm3,aseg.stats,Subcortical Volume (aseg.stats) of LeftAmygdala
+ST13CV,Left Banks of Superior Temporal Sulcus - Cortical Volume (ST13CV),Left Banks of Superior Temporal Sulcus,Cortical Volume,mm3,aparc.stats,Cortical Volume (aparc.stats) of LeftBankssts
+ST13SA,Left Banks of Superior Temporal Sulcus - Surface Area (ST13SA),Left Banks of Superior Temporal Sulcus,Surface Area,mm2,aparc.stats,Surface Area (aparc.stats) of LeftBankssts
+ST13TA,Left Banks of Superior Temporal Sulcus - Thickness Average (ST13TA),Left Banks of Superior Temporal Sulcus,Thickness Average,mm,aparc.stats,Thickness Average (aparc.stats) of LeftBankssts
+ST13TS,Left Banks of Superior Temporal Sulcus - Thickness SD (ST13TS),Left Banks of Superior Temporal Sulcus,Thickness Standard Deviation,mm,aparc.stats,Thickness Stardard Deviation (aparc.stats) of LeftBankssts
+ST14CV,Left Caudal Anterior Cingulate - Cortical Volume (ST14CV),Left Caudal Anterior Cingulate,Cortical Volume,mm3,aparc.stats,Cortical Volume (aparc.stats) of LeftCaudalAnteriorCingulate
+ST14SA,Left Caudal Anterior Cingulate - Surface Area (ST14SA),Left Caudal Anterior Cingulate,Surface Area,mm2,aparc.stats,Surface Area (aparc.stats) of LeftCaudalAnteriorCingulate
+ST14TA,Left Caudal Anterior Cingulate - Thickness Average (ST14TA),Left Caudal Anterior Cingulate,Thickness Average,mm,aparc.stats,Thickness Average (aparc.stats) of LeftCaudalAnteriorCingulate
+ST14TS,Left Caudal Anterior Cingulate - Thickness SD (ST14TS),Left Caudal Anterior Cingulate,Thickness Standard Deviation,mm,aparc.stats,Thickness Stardard Deviation (aparc.stats) of LeftCaudalAnteriorCingulate
+ST15CV,Left Caudal Middle Frontal - Cortical Volume (ST15CV),Left Caudal Middle Frontal,Cortical Volume,mm3,aparc.stats,Cortical Volume (aparc.stats) of LeftCaudalMiddleFrontal
+ST15SA,Left Caudal Middle Frontal - Surface Area (ST15SA),Left Caudal Middle Frontal,Surface Area,mm2,aparc.stats,Surface Area (aparc.stats) of LeftCaudalMiddleFrontal
+ST15TA,Left Caudal Middle Frontal - Thickness Average (ST15TA),Left Caudal Middle Frontal,Thickness Average,mm,aparc.stats,Thickness Average (aparc.stats) of LeftCaudalMiddleFrontal
+ST15TS,Left Caudal Middle Frontal - Thickness SD (ST15TS),Left Caudal Middle Frontal,Thickness Standard Deviation,mm,aparc.stats,Thickness Stardard Deviation (aparc.stats) of LeftCaudalMiddleFrontal
+ST16SV,Left Caudate - Volume (ST16SV),Left Caudate,Subcortical Volume,mm3,aseg.stats,Subcortical Volume (aseg.stats) of LeftCaudate
+ST17SV,Left Cerebellum Cortex - Volume (ST17SV),Left Cerebellum Cortex,Subcortical Volume,mm3,aseg.stats,Subcortical Volume (aseg.stats) of LeftCerebellumCortex
+ST18SV,Left Cerebellum WM - Volume (ST18SV),Left Cerebellum WM,Subcortical Volume,mm3,aseg.stats,Subcortical Volume (aseg.stats) of LeftCerebellumWM
+ST21SV,Left Choroid Plexus - Volume (ST21SV),Left Choroid Plexus,Subcortical Volume,mm3,aseg.stats,Subcortical Volume (aseg.stats) of LeftChoroidPlexus
+ST23CV,Left Cuneus - Cortical Volume (ST23CV),Left Cuneus,Cortical Volume,mm3,aparc.stats,Cortical Volume (aparc.stats) of LeftCuneus
+ST23SA,Left Cuneus - Surface Area (ST23SA),Left Cuneus,Surface Area,mm2,aparc.stats,Surface Area (aparc.stats) of LeftCuneus
+ST23TA,Left Cuneus - Thickness Average (ST23TA),Left Cuneus,Thickness Average,mm,aparc.stats,Thickness Average (aparc.stats) of LeftCuneus
+ST23TS,Left Cuneus - Thickness SD (ST23TS),Left Cuneus,Thickness Standard Deviation,mm,aparc.stats,Thickness Stardard Deviation (aparc.stats) of LeftCuneus
+ST24CV,Left Entorhinal - Cortical Volume (ST24CV),Left Entorhinal,Cortical Volume,mm3,aparc.stats,Cortical Volume (aparc.stats) of LeftEntorhinal
+ST24SA,Left Entorhinal - Surface Area (ST24SA),Left Entorhinal,Surface Area,mm2,aparc.stats,Surface Area (aparc.stats) of LeftEntorhinal
+ST24TA,Left Entorhinal - Thickness Average (ST24TA),Left Entorhinal,Thickness Average,mm,aparc.stats,Thickness Average (aparc.stats) of LeftEntorhinal
+ST24TS,Left Entorhinal - Thickness SD (ST24TS),Left Entorhinal,Thickness Standard Deviation,mm,aparc.stats,Thickness Stardard Deviation (aparc.stats) of LeftEntorhinal
+ST25CV,Left Frontal Pole - Cortical Volume (ST25CV),Left Frontal Pole,Cortical Volume,mm3,aparc.stats,Cortical Volume (aparc.stats) of LeftFrontalPole
+ST25SA,Left Frontal Pole - Surface Area (ST25SA),Left Frontal Pole,Surface Area,mm2,aparc.stats,Surface Area (aparc.stats) of LeftFrontalPole
+ST25TA,Left Frontal Pole - Thickness Average (ST25TA),Left Frontal Pole,Thickness Average,mm,aparc.stats,Thickness Average (aparc.stats) of LeftFrontalPole
+ST25TS,Left Frontal Pole - Thickness SD (ST25TS),Left Frontal Pole,Thickness Standard Deviation,mm,aparc.stats,Thickness Stardard Deviation (aparc.stats) of LeftFrontalPole
+ST26CV,Left Fusiform - Cortical Volume (ST26CV),Left Fusiform,Cortical Volume,mm3,aparc.stats,Cortical Volume (aparc.stats) of LeftFusiform
+ST26SA,Left Fusiform - Surface Area (ST26SA),Left Fusiform,Surface Area,mm2,aparc.stats,Surface Area (aparc.stats) of LeftFusiform
+ST26TA,Left Fusiform - Thickness Average (ST26TA),Left Fusiform,Thickness Average,mm,aparc.stats,Thickness Average (aparc.stats) of LeftFusiform
+ST26TS,Left Fusiform - Thickness SD (ST26TS),Left Fusiform,Thickness Standard Deviation,mm,aparc.stats,Thickness Stardard Deviation (aparc.stats) of LeftFusiform
+ST28SA,Left Hemisphere White Matter - Surface Area (ST28SA),Left Hemisphere White Matter,Surface Area,mm2,aparc.stats,Surface Area (aparc.stats) of LeftHemisphereWM
+ST29SV,Left Hippocampus - Volume (ST29SV),Left Hippocampus,Subcortical Volume,mm3,aseg.stats,Subcortical Volume (aseg.stats) of LeftHippocampus
+ST30SV,Left Inferior Lateral Ventricle - Volume (ST30SV),Left Inferior Lateral Ventricle,Subcortical Volume,mm3,aseg.stats,Subcortical Volume (aseg.stats) of LeftInferiorLateralVentricle
+ST31CV,Left Inferior Parietal - Cortical Volume (ST31CV),Left Inferior Parietal,Cortical Volume,mm3,aparc.stats,Cortical Volume (aparc.stats) of LeftInferiorParietal
+ST31SA,Left Inferior Parietal - Surface Area (ST31SA),Left Inferior Parietal,Surface Area,mm2,aparc.stats,Surface Area (aparc.stats) of LeftInferiorParietal
+ST31TA,Left Inferior Parietal - Thickness Average (ST31TA),Left Inferior Parietal,Thickness Average,mm,aparc.stats,Thickness Average (aparc.stats) of LeftInferiorParietal
+ST31TS,Left Inferior Parietal - Thickness SD (ST31TS),Left Inferior Parietal,Thickness Standard Deviation,mm,aparc.stats,Thickness Stardard Deviation (aparc.stats) of LeftInferiorParietal
+ST32CV,Left Inferior Temporal - Cortical Volume (ST32CV),Left Inferior Temporal,Cortical Volume,mm3,aparc.stats,Cortical Volume (aparc.stats) of LeftInferiorTemporal
+ST32SA,Left Inferior Temporal - Surface Area (ST32SA),Left Inferior Temporal,Surface Area,mm2,aparc.stats,Surface Area (aparc.stats) of LeftInferiorTemporal
+ST32TA,Left Inferior Temporal - Thickness Average (ST32TA),Left Inferior Temporal,Thickness Average,mm,aparc.stats,Thickness Average (aparc.stats) of LeftInferiorTemporal
+ST32TS,Left Inferior Temporal - Thickness SD (ST32TS),Left Inferior Temporal,Thickness Standard Deviation,mm,aparc.stats,Thickness Stardard Deviation (aparc.stats) of LeftInferiorTemporal
+ST34CV,Left Isthmus Cingulate - Cortical Volume (ST34CV),Left Isthmus Cingulate,Cortical Volume,mm3,aparc.stats,Cortical Volume (aparc.stats) of LeftIsthmusCingulate
+ST34SA,Left Isthmus Cingulate - Surface Area (ST34SA),Left Isthmus Cingulate,Surface Area,mm2,aparc.stats,Surface Area (aparc.stats) of LeftIsthmusCingulate
+ST34TA,Left Isthmus Cingulate - Thickness Average (ST34TA),Left Isthmus Cingulate,Thickness Average,mm,aparc.stats,Thickness Average (aparc.stats) of LeftIsthmusCingulate
+ST34TS,Left Isthmus Cingulate - Thickness SD (ST34TS),Left Isthmus Cingulate,Thickness Standard Deviation,mm,aparc.stats,Thickness Stardard Deviation (aparc.stats) of LeftIsthmusCingulate
+ST35CV,Left Lateral Occipital - Cortical Volume (ST35CV),Left Lateral Occipital,Cortical Volume,mm3,aparc.stats,Cortical Volume (aparc.stats) of LeftLateralOccipital
+ST35SA,Left Lateral Occipital - Surface Area (ST35SA),Left Lateral Occipital,Surface Area,mm2,aparc.stats,Surface Area (aparc.stats) of LeftLateralOccipital
+ST35TA,Left Lateral Occipital - Thickness Average (ST35TA),Left Lateral Occipital,Thickness Average,mm,aparc.stats,Thickness Average (aparc.stats) of LeftLateralOccipital
+ST35TS,Left Lateral Occipital - Thickness SD (ST35TS),Left Lateral Occipital,Thickness Standard Deviation,mm,aparc.stats,Thickness Stardard Deviation (aparc.stats) of LeftLateralOccipital
+ST36CV,Left Lateral Orbitofrontal - Cortical Volume (ST36CV),Left Lateral Orbitofrontal,Cortical Volume,mm3,aparc.stats,Cortical Volume (aparc.stats) of LeftLateralOrbitofrontal
+ST36SA,Left Lateral Orbitofrontal - Surface Area (ST36SA),Left Lateral Orbitofrontal,Surface Area,mm2,aparc.stats,Surface Area (aparc.stats) of LeftLateralOrbitofrontal
+ST36TA,Left Lateral Orbitofrontal - Thickness Average (ST36TA),Left Lateral Orbitofrontal,Thickness Average,mm,aparc.stats,Thickness Average (aparc.stats) of LeftLateralOrbitofrontal
+ST36TS,Left Lateral Orbitofrontal - Thickness SD (ST36TS),Left Lateral Orbitofrontal,Thickness Standard Deviation,mm,aparc.stats,Thickness Stardard Deviation (aparc.stats) of LeftLateralOrbitofrontal
+ST37SV,Left Lateral Ventricle - Volume (ST37SV),Left Lateral Ventricle,Subcortical Volume,mm3,aseg.stats,Subcortical Volume (aseg.stats) of LeftLateralVentricle
+ST38CV,Left Lingual - Cortical Volume (ST38CV),Left Lingual,Cortical Volume,mm3,aparc.stats,Cortical Volume (aparc.stats) of LeftLingual
+ST38SA,Left Lingual - Surface Area (ST38SA),Left Lingual,Surface Area,mm2,aparc.stats,Surface Area (aparc.stats) of LeftLingual
+ST38TA,Left Lingual - Thickness Average (ST38TA),Left Lingual,Thickness Average,mm,aparc.stats,Thickness Average (aparc.stats) of LeftLingual
+ST38TS,Left Lingual - Thickness SD (ST38TS),Left Lingual,Thickness Standard Deviation,mm,aparc.stats,Thickness Stardard Deviation (aparc.stats) of LeftLingual
+ST39CV,Left Medial Orbitofrontal - Cortical Volume (ST39CV),Left Medial Orbitofrontal,Cortical Volume,mm3,aparc.stats,Cortical Volume (aparc.stats) of LeftMedialOrbitofrontal
+ST39SA,Left Medial Orbitofrontal - Surface Area (ST39SA),Left Medial Orbitofrontal,Surface Area,mm2,aparc.stats,Surface Area (aparc.stats) of LeftMedialOrbitofrontal
+ST39TA,Left Medial Orbitofrontal - Thickness Average (ST39TA),Left Medial Orbitofrontal,Thickness Average,mm,aparc.stats,Thickness Average (aparc.stats) of LeftMedialOrbitofrontal
+ST39TS,Left Medial Orbitofrontal - Thickness SD (ST39TS),Left Medial Orbitofrontal,Thickness Standard Deviation,mm,aparc.stats,Thickness Stardard Deviation (aparc.stats) of LeftMedialOrbitofrontal
+ST40CV,Left Middle Temporal - Cortical Volume (ST40CV),Left Middle Temporal,Cortical Volume,mm3,aparc.stats,Cortical Volume (aparc.stats) of LeftMiddleTemporal
+ST40SA,Left Middle Temporal - Surface Area (ST40SA),Left Middle Temporal,Surface Area,mm2,aparc.stats,Surface Area (aparc.stats) of LeftMiddleTemporal
+ST40TA,Left Middle Temporal - Thickness Average (ST40TA),Left Middle Temporal,Thickness Average,mm,aparc.stats,Thickness Average (aparc.stats) of LeftMiddleTemporal
+ST40TS,Left Middle Temporal - Thickness SD (ST40TS),Left Middle Temporal,Thickness Standard Deviation,mm,aparc.stats,Thickness Stardard Deviation (aparc.stats) of LeftMiddleTemporal
+ST42SV,Left Pallidum - Volume (ST42SV),Left Pallidum,Subcortical Volume,mm3,aseg.stats,Subcortical Volume (aseg.stats) of LeftPallidum
+ST43CV,Left Paracentral - Cortical Volume (ST43CV),Left Paracentral,Cortical Volume,mm3,aparc.stats,Cortical Volume (aparc.stats) of LeftParacentral
+ST43SA,Left Paracentral - Surface Area (ST43SA),Left Paracentral,Surface Area,mm2,aparc.stats,Surface Area (aparc.stats) of LeftParacentral
+ST43TA,Left Paracentral - Thickness Average (ST43TA),Left Paracentral,Thickness Average,mm,aparc.stats,Thickness Average (aparc.stats) of LeftParacentral
+ST43TS,Left Paracentral - Thickness SD (ST43TS),Left Paracentral,Thickness Standard Deviation,mm,aparc.stats,Thickness Stardard Deviation (aparc.stats) of LeftParacentral
+ST44CV,Left Parahippocampal - Cortical Volume (ST44CV),Left Parahippocampal,Cortical Volume,mm3,aparc.stats,Cortical Volume (aparc.stats) of LeftParahippocampal
+ST44SA,Left Parahippocampal - Surface Area (ST44SA),Left Parahippocampal,Surface Area,mm2,aparc.stats,Surface Area (aparc.stats) of LeftParahippocampal
+ST44TA,Left Parahippocampal - Thickness Average (ST44TA),Left Parahippocampal,Thickness Average,mm,aparc.stats,Thickness Average (aparc.stats) of LeftParahippocampal
+ST44TS,Left Parahippocampal - Thickness SD (ST44TS),Left Parahippocampal,Thickness Standard Deviation,mm,aparc.stats,Thickness Stardard Deviation (aparc.stats) of LeftParahippocampal
+ST45CV,Left Pars Opercularis - Cortical Volume (ST45CV),Left Pars Opercularis,Cortical Volume,mm3,aparc.stats,Cortical Volume (aparc.stats) of LeftParsOpercularis
+ST45SA,Left Pars Opercularis - Surface Area (ST45SA),Left Pars Opercularis,Surface Area,mm2,aparc.stats,Surface Area (aparc.stats) of LeftParsOpercularis
+ST45TA,Left Pars Opercularis - Thickness Average (ST45TA),Left Pars Opercularis,Thickness Average,mm,aparc.stats,Thickness Average (aparc.stats) of LeftParsOpercularis
+ST45TS,Left Pars Opercularis - Thickness SD (ST45TS),Left Pars Opercularis,Thickness Standard Deviation,mm,aparc.stats,Thickness Stardard Deviation (aparc.stats) of LeftParsOpercularis
+ST46CV,Left Pars Orbitalis - Cortical Volume (ST46CV),Left Pars Orbitalis,Cortical Volume,mm3,aparc.stats,Cortical Volume (aparc.stats) of LeftParsOrbitalis
+ST46SA,Left Pars Orbitalis - Surface Area (ST46SA),Left Pars Orbitalis,Surface Area,mm2,aparc.stats,Surface Area (aparc.stats) of LeftParsOrbitalis
+ST46TA,Left Pars Orbitalis - Thickness Average (ST46TA),Left Pars Orbitalis,Thickness Average,mm,aparc.stats,Thickness Average (aparc.stats) of LeftParsOrbitalis
+ST46TS,Left Pars Orbitalis - Thickness SD (ST46TS),Left Pars Orbitalis,Thickness Standard Deviation,mm,aparc.stats,Thickness Stardard Deviation (aparc.stats) of LeftParsOrbitalis
+ST47CV,Left Pars Triangularis - Cortical Volume (ST47CV),Left Pars Triangularis,Cortical Volume,mm3,aparc.stats,Cortical Volume (aparc.stats) of LeftParsTriangularis
+ST47SA,Left Pars Triangularis - Surface Area (ST47SA),Left Pars Triangularis,Surface Area,mm2,aparc.stats,Surface Area (aparc.stats) of LeftParsTriangularis
+ST47TA,Left Pars Triangularis - Thickness Average (ST47TA),Left Pars Triangularis,Thickness Average,mm,aparc.stats,Thickness Average (aparc.stats) of LeftParsTriangularis
+ST47TS,Left Pars Triangularis - Thickness SD (ST47TS),Left Pars Triangularis,Thickness Standard Deviation,mm,aparc.stats,Thickness Stardard Deviation (aparc.stats) of LeftParsTriangularis
+ST48CV,Left Pericalcarine - Cortical Volume (ST48CV),Left Pericalcarine,Cortical Volume,mm3,aparc.stats,Cortical Volume (aparc.stats) of LeftPericalcarine
+ST48SA,Left Pericalcarine - Surface Area (ST48SA),Left Pericalcarine,Surface Area,mm2,aparc.stats,Surface Area (aparc.stats) of LeftPericalcarine
+ST48TA,Left Pericalcarine - Thickness Average (ST48TA),Left Pericalcarine,Thickness Average,mm,aparc.stats,Thickness Average (aparc.stats) of LeftPericalcarine
+ST48TS,Left Pericalcarine - Thickness SD (ST48TS),Left Pericalcarine,Thickness Standard Deviation,mm,aparc.stats,Thickness Stardard Deviation (aparc.stats) of LeftPericalcarine
+ST49CV,Left Postcentral - Cortical Volume (ST49CV),Left Postcentral,Cortical Volume,mm3,aparc.stats,Cortical Volume (aparc.stats) of LeftPostcentral
+ST49SA,Left Postcentral - Surface Area (ST49SA),Left Postcentral,Surface Area,mm2,aparc.stats,Surface Area (aparc.stats) of LeftPostcentral
+ST49TA,Left Postcentral - Thickness Average (ST49TA),Left Postcentral,Thickness Average,mm,aparc.stats,Thickness Average (aparc.stats) of LeftPostcentral
+ST49TS,Left Postcentral - Thickness SD (ST49TS),Left Postcentral,Thickness Standard Deviation,mm,aparc.stats,Thickness Stardard Deviation (aparc.stats) of LeftPostcentral
+ST50CV,Left Posterior Cingulate - Cortical Volume (ST50CV),Left Posterior Cingulate,Cortical Volume,mm3,aparc.stats,Cortical Volume (aparc.stats) of LeftPosteriorCingulate
+ST50SA,Left Posterior Cingulate - Surface Area (ST50SA),Left Posterior Cingulate,Surface Area,mm2,aparc.stats,Surface Area (aparc.stats) of LeftPosteriorCingulate
+ST50TA,Left Posterior Cingulate - Thickness Average (ST50TA),Left Posterior Cingulate,Thickness Average,mm,aparc.stats,Thickness Average (aparc.stats) of LeftPosteriorCingulate
+ST50TS,Left Posterior Cingulate - Thickness SD (ST50TS),Left Posterior Cingulate,Thickness Standard Deviation,mm,aparc.stats,Thickness Stardard Deviation (aparc.stats) of LeftPosteriorCingulate
+ST51CV,Left Precentral - Cortical Volume (ST51CV),Left Precentral,Cortical Volume,mm3,aparc.stats,Cortical Volume (aparc.stats) of LeftPrecentral
+ST51SA,Left Precentral - Surface Area (ST51SA),Left Precentral,Surface Area,mm2,aparc.stats,Surface Area (aparc.stats) of LeftPrecentral
+ST51TA,Left Precentral - Thickness Average (ST51TA),Left Precentral,Thickness Average,mm,aparc.stats,Thickness Average (aparc.stats) of LeftPrecentral
+ST51TS,Left Precentral - Thickness SD (ST51TS),Left Precentral,Thickness Standard Deviation,mm,aparc.stats,Thickness Stardard Deviation (aparc.stats) of LeftPrecentral
+ST52CV,Left Precuneus - Cortical Volume (ST52CV),Left Precuneus,Cortical Volume,mm3,aparc.stats,Cortical Volume (aparc.stats) of LeftPrecuneus
+ST52SA,Left Precuneus - Surface Area (ST52SA),Left Precuneus,Surface Area,mm2,aparc.stats,Surface Area (aparc.stats) of LeftPrecuneus
+ST52TA,Left Precuneus - Thickness Average (ST52TA),Left Precuneus,Thickness Average,mm,aparc.stats,Thickness Average (aparc.stats) of LeftPrecuneus
+ST52TS,Left Precuneus - Thickness SD (ST52TS),Left Precuneus,Thickness Standard Deviation,mm,aparc.stats,Thickness Stardard Deviation (aparc.stats) of LeftPrecuneus
+ST53SV,Left Putamen - Volume (ST53SV),Left Putamen,Subcortical Volume,mm3,aseg.stats,Subcortical Volume (aseg.stats) of LeftPutamen
+ST54CV,Left Rostral Anterior Cingulate - Cortical Volume (ST54CV),Left Rostral Anterior Cingulate,Cortical Volume,mm3,aparc.stats,Cortical Volume (aparc.stats) of LeftRostralAnteriorCingulate
+ST54SA,Left Rostral Anterior Cingulate - Surface Area (ST54SA),Left Rostral Anterior Cingulate,Surface Area,mm2,aparc.stats,Surface Area (aparc.stats) of LeftRostralAnteriorCingulate
+ST54TA,Left Rostral Anterior Cingulate - Thickness Average (ST54TA),Left Rostral Anterior Cingulate,Thickness Average,mm,aparc.stats,Thickness Average (aparc.stats) of LeftRostralAnteriorCingulate
+ST54TS,Left Rostral Anterior Cingulate - Thickness SD (ST54TS),Left Rostral Anterior Cingulate,Thickness Standard Deviation,mm,aparc.stats,Thickness Stardard Deviation (aparc.stats) of LeftRostralAnteriorCingulate
+ST55CV,Left Rostral Middle Frontal - Cortical Volume (ST55CV),Left Rostral Middle Frontal,Cortical Volume,mm3,aparc.stats,Cortical Volume (aparc.stats) of LeftRostralMiddleFrontal
+ST55SA,Left Rostral Middle Frontal - Surface Area (ST55SA),Left Rostral Middle Frontal,Surface Area,mm2,aparc.stats,Surface Area (aparc.stats) of LeftRostralMiddleFrontal
+ST55TA,Left Rostral Middle Frontal - Thickness Average (ST55TA),Left Rostral Middle Frontal,Thickness Average,mm,aparc.stats,Thickness Average (aparc.stats) of LeftRostralMiddleFrontal
+ST55TS,Left Rostral Middle Frontal - Thickness SD (ST55TS),Left Rostral Middle Frontal,Thickness Standard Deviation,mm,aparc.stats,Thickness Stardard Deviation (aparc.stats) of LeftRostralMiddleFrontal
+ST56CV,Left Superior Frontal - Cortical Volume (ST56CV),Left Superior Frontal,Cortical Volume,mm3,aparc.stats,Cortical Volume (aparc.stats) of LeftSuperiorFrontal
+ST56SA,Left Superior Frontal - Surface Area (ST56SA),Left Superior Frontal,Surface Area,mm2,aparc.stats,Surface Area (aparc.stats) of LeftSuperiorFrontal
+ST56TA,Left Superior Frontal - Thickness Average (ST56TA),Left Superior Frontal,Thickness Average,mm,aparc.stats,Thickness Average (aparc.stats) of LeftSuperiorFrontal
+ST56TS,Left Superior Frontal - Thickness SD (ST56TS),Left Superior Frontal,Thickness Standard Deviation,mm,aparc.stats,Thickness Stardard Deviation (aparc.stats) of LeftSuperiorFrontal
+ST57CV,Left Superior Parietal - Cortical Volume (ST57CV),Left Superior Parietal,Cortical Volume,mm3,aparc.stats,Cortical Volume (aparc.stats) of LeftSuperiorParietal
+ST57SA,Left Superior Parietal - Surface Area (ST57SA),Left Superior Parietal,Surface Area,mm2,aparc.stats,Surface Area (aparc.stats) of LeftSuperiorParietal
+ST57TA,Left Superior Parietal - Thickness Average (ST57TA),Left Superior Parietal,Thickness Average,mm,aparc.stats,Thickness Average (aparc.stats) of LeftSuperiorParietal
+ST57TS,Left Superior Parietal - Thickness SD (ST57TS),Left Superior Parietal,Thickness Standard Deviation,mm,aparc.stats,Thickness Stardard Deviation (aparc.stats) of LeftSuperiorParietal
+ST58CV,Left Superior Temporal - Cortical Volume (ST58CV),Left Superior Temporal,Cortical Volume,mm3,aparc.stats,Cortical Volume (aparc.stats) of LeftSuperiorTemporal
+ST58SA,Left Superior Temporal - Surface Area (ST58SA),Left Superior Temporal,Surface Area,mm2,aparc.stats,Surface Area (aparc.stats) of LeftSuperiorTemporal
+ST58TA,Left Superior Temporal - Thickness Average (ST58TA),Left Superior Temporal,Thickness Average,mm,aparc.stats,Thickness Average (aparc.stats) of LeftSuperiorTemporal
+ST58TS,Left Superior Temporal - Thickness SD (ST58TS),Left Superior Temporal,Thickness Standard Deviation,mm,aparc.stats,Thickness Stardard Deviation (aparc.stats) of LeftSuperiorTemporal
+ST59CV,Left Supramarginal - Cortical Volume (ST59CV),Left Supramarginal,Cortical Volume,mm3,aparc.stats,Cortical Volume (aparc.stats) of LeftSupramarginal
+ST59SA,Left Supramarginal - Surface Area (ST59SA),Left Supramarginal,Surface Area,mm2,aparc.stats,Surface Area (aparc.stats) of LeftSupramarginal
+ST59TA,Left Supramarginal - Thickness Average (ST59TA),Left Supramarginal,Thickness Average,mm,aparc.stats,Thickness Average (aparc.stats) of LeftSupramarginal
+ST59TS,Left Supramarginal - Thickness SD (ST59TS),Left Supramarginal,Thickness Standard Deviation,mm,aparc.stats,Thickness Stardard Deviation (aparc.stats) of LeftSupramarginal
+ST60CV,Left Temporal Pole - Cortical Volume (ST60CV),Left Temporal Pole,Cortical Volume,mm3,aparc.stats,Cortical Volume (aparc.stats) of LeftTemporalPole
+ST60SA,Left Temporal Pole - Surface Area (ST60SA),Left Temporal Pole,Surface Area,mm2,aparc.stats,Surface Area (aparc.stats) of LeftTemporalPole
+ST60TA,Left Temporal Pole - Thickness Average (ST60TA),Left Temporal Pole,Thickness Average,mm,aparc.stats,Thickness Average (aparc.stats) of LeftTemporalPole
+ST60TS,Left Temporal Pole - Thickness SD (ST60TS),Left Temporal Pole,Thickness Standard Deviation,mm,aparc.stats,Thickness Stardard Deviation (aparc.stats) of LeftTemporalPole
+ST61SV,Left Thalamus - Volume (ST61SV),Left Thalamus,Subcortical Volume,mm3,aseg.stats,Subcortical Volume (aseg.stats) of LeftThalamus
+ST62CV,Left Transverse Temporal - Cortical Volume (ST62CV),Left Transverse Temporal,Cortical Volume,mm3,aparc.stats,Cortical Volume (aparc.stats) of LeftTransverseTemporal
+ST62SA,Left Transverse Temporal - Surface Area (ST62SA),Left Transverse Temporal,Surface Area,mm2,aparc.stats,Surface Area (aparc.stats) of LeftTransverseTemporal
+ST62TA,Left Transverse Temporal - Thickness Average (ST62TA),Left Transverse Temporal,Thickness Average,mm,aparc.stats,Thickness Average (aparc.stats) of LeftTransverseTemporal
+ST62TS,Left Transverse Temporal - Thickness SD (ST62TS),Left Transverse Temporal,Thickness Standard Deviation,mm,aparc.stats,Thickness Stardard Deviation (aparc.stats) of LeftTransverseTemporal
+ST65SV,Left Ventral DC - Volume (ST65SV),Left Ventral DC,Subcortical Volume,mm3,aseg.stats,Subcortical Volume (aseg.stats) of LeftVentralDC
+ST66SV,Left Vessel - Volume (ST66SV),Left Vessel,Subcortical Volume,mm3,aseg.stats,Subcortical Volume (aseg.stats) of LeftVessel
+ST68SV,Non White Matter Hypointensities - Volume (ST68SV),Non White Matter Hypointensities,Subcortical Volume,mm3,aseg.stats,Subcortical Volume (aseg.stats) of NonWMHypoIntensities
+ST69SV,Optic Chiasm - Volume (ST69SV),Optic Chiasm,Subcortical Volume,mm3,aseg.stats,Subcortical Volume (aseg.stats) of OpticChiasm
+ST70SV,Right Accumbens Area - Volume (ST70SV),Right Accumbens Area,Subcortical Volume,mm3,aseg.stats,Subcortical Volume (aseg.stats) of RightAccumbensArea
+ST71SV,Right Amygdala - Volume (ST71SV),Right Amygdala,Subcortical Volume,mm3,aseg.stats,Subcortical Volume (aseg.stats) of RightAmygdala
+ST72CV,Right Banks of Superior Temporal Sulcus - Cortical Volume (ST72CV),Right Banks of Superior Temporal Sulcus,Cortical Volume,mm3,aparc.stats,Cortical Volume (aparc.stats) of RightBankssts
+ST72SA,Right Banks of Superior Temporal Sulcus - Surface Area (ST72SA),Right Banks of Superior Temporal Sulcus,Surface Area,mm2,aparc.stats,Surface Area (aparc.stats) of RightBankssts
+ST72TA,Right Banks of Superior Temporal Sulcus - Thickness Average (ST72TA),Right Banks of Superior Temporal Sulcus,Thickness Average,mm,aparc.stats,Thickness Average (aparc.stats) of RightBankssts
+ST72TS,Right Banks of Superior Temporal Sulcus - Thickness SD (ST72TS),Right Banks of Superior Temporal Sulcus,Thickness Standard Deviation,mm,aparc.stats,Thickness Stardard Deviation (aparc.stats) of RightBankssts
+ST73CV,Right Caudal Anterior Cingulate - Cortical Volume (ST73CV),Right Caudal Anterior Cingulate,Cortical Volume,mm3,aparc.stats,Cortical Volume (aparc.stats) of RightCaudalAnteriorCingulate
+ST73SA,Right Caudal Anterior Cingulate - Surface Area (ST73SA),Right Caudal Anterior Cingulate,Surface Area,mm2,aparc.stats,Surface Area (aparc.stats) of RightCaudalAnteriorCingulate
+ST73TA,Right Caudal Anterior Cingulate - Thickness Average (ST73TA),Right Caudal Anterior Cingulate,Thickness Average,mm,aparc.stats,Thickness Average (aparc.stats) of RightCaudalAnteriorCingulate
+ST73TS,Right Caudal Anterior Cingulate - Thickness SD (ST73TS),Right Caudal Anterior Cingulate,Thickness Standard Deviation,mm,aparc.stats,Thickness Stardard Deviation (aparc.stats) of RightCaudalAnteriorCingulate
+ST74CV,Right Caudal Middle Frontal - Cortical Volume (ST74CV),Right Caudal Middle Frontal,Cortical Volume,mm3,aparc.stats,Cortical Volume (aparc.stats) of RightCaudalMiddleFrontal
+ST74SA,Right Caudal Middle Frontal - Surface Area (ST74SA),Right Caudal Middle Frontal,Surface Area,mm2,aparc.stats,Surface Area (aparc.stats) of RightCaudalMiddleFrontal
+ST74TA,Right Caudal Middle Frontal - Thickness Average (ST74TA),Right Caudal Middle Frontal,Thickness Average,mm,aparc.stats,Thickness Average (aparc.stats) of RightCaudalMiddleFrontal
+ST74TS,Right Caudal Middle Frontal - Thickness SD (ST74TS),Right Caudal Middle Frontal,Thickness Standard Deviation,mm,aparc.stats,Thickness Stardard Deviation (aparc.stats) of RightCaudalMiddleFrontal
+ST75SV,Right Caudate - Volume (ST75SV),Right Caudate,Subcortical Volume,mm3,aseg.stats,Subcortical Volume (aseg.stats) of RightCaudate
+ST76SV,Right Cerebellum Cortex - Volume (ST76SV),Right Cerebellum Cortex,Subcortical Volume,mm3,aseg.stats,Subcortical Volume (aseg.stats) of RightCerebellumCortex
+ST77SV,Right Cerebellum WM - Volume (ST77SV),Right Cerebellum WM,Subcortical Volume,mm3,aseg.stats,Subcortical Volume (aseg.stats) of RightCerebellumWM
+ST80SV,Right Choroid Plexus - Volume (ST80SV),Right Choroid Plexus,Subcortical Volume,mm3,aseg.stats,Subcortical Volume (aseg.stats) of RightChoroidPlexus
+ST82CV,Right Cuneus - Cortical Volume (ST82CV),Right Cuneus,Cortical Volume,mm3,aparc.stats,Cortical Volume (aparc.stats) of RightCuneus
+ST82SA,Right Cuneus - Surface Area (ST82SA),Right Cuneus,Surface Area,mm2,aparc.stats,Surface Area (aparc.stats) of RightCuneus
+ST82TA,Right Cuneus - Thickness Average (ST82TA),Right Cuneus,Thickness Average,mm,aparc.stats,Thickness Average (aparc.stats) of RightCuneus
+ST82TS,Right Cuneus - Thickness SD (ST82TS),Right Cuneus,Thickness Standard Deviation,mm,aparc.stats,Thickness Stardard Deviation (aparc.stats) of RightCuneus
+ST83CV,Right Entorhinal - Cortical Volume (ST83CV),Right Entorhinal,Cortical Volume,mm3,aparc.stats,Cortical Volume (aparc.stats) of RightEntorhinal
+ST83SA,Right Entorhinal - Surface Area (ST83SA),Right Entorhinal,Surface Area,mm2,aparc.stats,Surface Area (aparc.stats) of RightEntorhinal
+ST83TA,Right Entorhinal - Thickness Average (ST83TA),Right Entorhinal,Thickness Average,mm,aparc.stats,Thickness Average (aparc.stats) of RightEntorhinal
+ST83TS,Right Entorhinal - Thickness SD (ST83TS),Right Entorhinal,Thickness Standard Deviation,mm,aparc.stats,Thickness Stardard Deviation (aparc.stats) of RightEntorhinal
+ST84CV,Right Frontal Pole - Cortical Volume (ST84CV),Right Frontal Pole,Cortical Volume,mm3,aparc.stats,Cortical Volume (aparc.stats) of RightFrontalPole
+ST84SA,Right Frontal Pole - Surface Area (ST84SA),Right Frontal Pole,Surface Area,mm2,aparc.stats,Surface Area (aparc.stats) of RightFrontalPole
+ST84TA,Right Frontal Pole - Thickness Average (ST84TA),Right Frontal Pole,Thickness Average,mm,aparc.stats,Thickness Average (aparc.stats) of RightFrontalPole
+ST84TS,Right Frontal Pole - Thickness SD (ST84TS),Right Frontal Pole,Thickness Standard Deviation,mm,aparc.stats,Thickness Stardard Deviation (aparc.stats) of RightFrontalPole
+ST85CV,Right Fusiform - Cortical Volume (ST85CV),Right Fusiform,Cortical Volume,mm3,aparc.stats,Cortical Volume (aparc.stats) of RightFusiform
+ST85SA,Right Fusiform - Surface Area (ST85SA),Right Fusiform,Surface Area,mm2,aparc.stats,Surface Area (aparc.stats) of RightFusiform
+ST85TA,Right Fusiform - Thickness Average (ST85TA),Right Fusiform,Thickness Average,mm,aparc.stats,Thickness Average (aparc.stats) of RightFusiform
+ST85TS,Right Fusiform - Thickness SD (ST85TS),Right Fusiform,Thickness Standard Deviation,mm,aparc.stats,Thickness Stardard Deviation (aparc.stats) of RightFusiform
+ST87sa,Right Hemisphere White Matter - Surface Area (ST87sa),Right Hemisphere White Matter,Surface Area,mm2,aparc.stats,Surface Area (aparc.stats) of RightHemisphereWM
+ST88SV,Right Hippocampus - Volume (ST88SV),Right Hippocampus,Subcortical Volume,mm3,aseg.stats,Subcortical Volume (aseg.stats) of RightHippocampus
+ST89SV,Right Inferior Lateral Ventricle - Volume (ST89SV),Right Inferior Lateral Ventricle,Subcortical Volume,mm3,aseg.stats,Subcortical Volume (aseg.stats) of RightInferiorLateralVentricle
+ST90CV,Right Inferior Parietal - Cortical Volume (ST90CV),Right Inferior Parietal,Cortical Volume,mm3,aparc.stats,Cortical Volume (aparc.stats) of RightInferiorParietal
+ST90SA,Right Inferior Parietal - Surface Area (ST90SA),Right Inferior Parietal,Surface Area,mm2,aparc.stats,Surface Area (aparc.stats) of RightInferiorParietal
+ST90TA,Right Inferior Parietal - Thickness Average (ST90TA),Right Inferior Parietal,Thickness Average,mm,aparc.stats,Thickness Average (aparc.stats) of RightInferiorParietal
+ST90TS,Right Inferior Parietal - Thickness SD (ST90TS),Right Inferior Parietal,Thickness Standard Deviation,mm,aparc.stats,Thickness Stardard Deviation (aparc.stats) of RightInferiorParietal
+ST91CV,Right Inferior Temporal - Cortical Volume (ST91CV),Right Inferior Temporal,Cortical Volume,mm3,aparc.stats,Cortical Volume (aparc.stats) of RightInferiorTemporal
+ST91SA,Right Inferior Temporal - Surface Area (ST91SA),Right Inferior Temporal,Surface Area,mm2,aparc.stats,Surface Area (aparc.stats) of RightInferiorTemporal
+ST91TA,Right Inferior Temporal - Thickness Average (ST91TA),Right Inferior Temporal,Thickness Average,mm,aparc.stats,Thickness Average (aparc.stats) of RightInferiorTemporal
+ST91TS,Right Inferior Temporal - Thickness SD (ST91TS),Right Inferior Temporal,Thickness Standard Deviation,mm,aparc.stats,Thickness Stardard Deviation (aparc.stats) of RightInferiorTemporal
+ST93CV,Right Isthmus Cingulate - Cortical Volume (ST93CV),Right Isthmus Cingulate,Cortical Volume,mm3,aparc.stats,Cortical Volume (aparc.stats) of RightIsthmusCingulate
+ST93SA,Right Isthmus Cingulate - Surface Area (ST93SA),Right Isthmus Cingulate,Surface Area,mm2,aparc.stats,Surface Area (aparc.stats) of RightIsthmusCingulate
+ST93TA,Right Isthmus Cingulate - Thickness Average (ST93TA),Right Isthmus Cingulate,Thickness Average,mm,aparc.stats,Thickness Average (aparc.stats) of RightIsthmusCingulate
+ST93TS,Right Isthmus Cingulate - Thickness SD (ST93TS),Right Isthmus Cingulate,Thickness Standard Deviation,mm,aparc.stats,Thickness Stardard Deviation (aparc.stats) of RightIsthmusCingulate
+ST94CV,Right Lateral Occipital - Cortical Volume (ST94CV),Right Lateral Occipital,Cortical Volume,mm3,aparc.stats,Cortical Volume (aparc.stats) of RightLateralOccipital
+ST94SA,Right Lateral Occipital - Surface Area (ST94SA),Right Lateral Occipital,Surface Area,mm2,aparc.stats,Surface Area (aparc.stats) of RightLateralOccipital
+ST94TA,Right Lateral Occipital - Thickness Average (ST94TA),Right Lateral Occipital,Thickness Average,mm,aparc.stats,Thickness Average (aparc.stats) of RightLateralOccipital
+ST94TS,Right Lateral Occipital - Thickness SD (ST94TS),Right Lateral Occipital,Thickness Standard Deviation,mm,aparc.stats,Thickness Stardard Deviation (aparc.stats) of RightLateralOccipital
+ST95CV,Right Lateral Orbitofrontal - Cortical Volume (ST95CV),Right Lateral Orbitofrontal,Cortical Volume,mm3,aparc.stats,Cortical Volume (aparc.stats) of RightLateralOrbitofrontal
+ST95SA,Right Lateral Orbitofrontal - Surface Area (ST95SA),Right Lateral Orbitofrontal,Surface Area,mm2,aparc.stats,Surface Area (aparc.stats) of RightLateralOrbitofrontal
+ST95TA,Right Lateral Orbitofrontal - Thickness Average (ST95TA),Right Lateral Orbitofrontal,Thickness Average,mm,aparc.stats,Thickness Average (aparc.stats) of RightLateralOrbitofrontal
+ST95TS,Right Lateral Orbitofrontal - Thickness SD (ST95TS),Right Lateral Orbitofrontal,Thickness Standard Deviation,mm,aparc.stats,Thickness Stardard Deviation (aparc.stats) of RightLateralOrbitofrontal
+ST96SV,Right Lateral Ventricle - Volume (ST96SV),Right Lateral Ventricle,Subcortical Volume,mm3,aseg.stats,Subcortical Volume (aseg.stats) of RightLateralVentricle
+ST97CV,Right Lingual - Cortical Volume (ST97CV),Right Lingual,Cortical Volume,mm3,aparc.stats,Cortical Volume (aparc.stats) of RightLingual
+ST97SA,Right Lingual - Surface Area (ST97SA),Right Lingual,Surface Area,mm2,aparc.stats,Surface Area (aparc.stats) of RightLingual
+ST97TA,Right Lingual - Thickness Average (ST97TA),Right Lingual,Thickness Average,mm,aparc.stats,Thickness Average (aparc.stats) of RightLingual
+ST97TS,Right Lingual - Thickness SD (ST97TS),Right Lingual,Thickness Standard Deviation,mm,aparc.stats,Thickness Stardard Deviation (aparc.stats) of RightLingual
+ST98CV,Right Medial Orbitofrontal - Cortical Volume (ST98CV),Right Medial Orbitofrontal,Cortical Volume,mm3,aparc.stats,Cortical Volume (aparc.stats) of RightMedialOrbitofrontal
+ST98SA,Right Medial Orbitofrontal - Surface Area (ST98SA),Right Medial Orbitofrontal,Surface Area,mm2,aparc.stats,Surface Area (aparc.stats) of RightMedialOrbitofrontal
+ST98TA,Right Medial Orbitofrontal - Thickness Average (ST98TA),Right Medial Orbitofrontal,Thickness Average,mm,aparc.stats,Thickness Average (aparc.stats) of RightMedialOrbitofrontal
+ST98TS,Right Medial Orbitofrontal - Thickness SD (ST98TS),Right Medial Orbitofrontal,Thickness Standard Deviation,mm,aparc.stats,Thickness Stardard Deviation (aparc.stats) of RightMedialOrbitofrontal
+ST99CV,Right Middle Temporal - Cortical Volume (ST99CV),Right Middle Temporal,Cortical Volume,mm3,aparc.stats,Cortical Volume (aparc.stats) of RightMiddleTemporal
+ST99SA,Right Middle Temporal - Surface Area (ST99SA),Right Middle Temporal,Surface Area,mm2,aparc.stats,Surface Area (aparc.stats) of RightMiddleTemporal
+ST99TA,Right Middle Temporal - Thickness Average (ST99TA),Right Middle Temporal,Thickness Average,mm,aparc.stats,Thickness Average (aparc.stats) of RightMiddleTemporal
+ST99TS,Right Middle Temporal - Thickness SD (ST99TS),Right Middle Temporal,Thickness Standard Deviation,mm,aparc.stats,Thickness Stardard Deviation (aparc.stats) of RightMiddleTemporal
+ST101SV,Right Pallidum - Volume (ST101SV),Right Pallidum,Subcortical Volume,mm3,aseg.stats,Subcortical Volume (aseg.stats) of RightPallidum
+ST102CV,Right Paracentral - Cortical Volume (ST102CV),Right Paracentral,Cortical Volume,mm3,aparc.stats,Cortical Volume (aparc.stats) of RightParacentral
+ST102SA,Right Paracentral - Surface Area (ST102SA),Right Paracentral,Surface Area,mm2,aparc.stats,Surface Area (aparc.stats) of RightParacentral
+ST102TA,Right Paracentral - Thickness Average (ST102TA),Right Paracentral,Thickness Average,mm,aparc.stats,Thickness Average (aparc.stats) of RightParacentral
+ST102TS,Right Paracentral - Thickness SD (ST102TS),Right Paracentral,Thickness Standard Deviation,mm,aparc.stats,Thickness Stardard Deviation (aparc.stats) of RightParacentral
+ST103CV,Right Parahippocampal - Cortical Volume (ST103CV),Right Parahippocampal,Cortical Volume,mm3,aparc.stats,Cortical Volume (aparc.stats) of RightParahippocampal
+ST103SA,Right Parahippocampal - Surface Area (ST103SA),Right Parahippocampal,Surface Area,mm2,aparc.stats,Surface Area (aparc.stats) of RightParahippocampal
+ST103TA,Right Parahippocampal - Thickness Average (ST103TA),Right Parahippocampal,Thickness Average,mm,aparc.stats,Thickness Average (aparc.stats) of RightParahippocampal
+ST103TS,Right Parahippocampal - Thickness SD (ST103TS),Right Parahippocampal,Thickness Standard Deviation,mm,aparc.stats,Thickness Stardard Deviation (aparc.stats) of RightParahippocampal
+ST104CV,Right Pars Opercularis - Cortical Volume (ST104CV),Right Pars Opercularis,Cortical Volume,mm3,aparc.stats,Cortical Volume (aparc.stats) of RightParsOpercularis
+ST104SA,Right Pars Opercularis - Surface Area (ST104SA),Right Pars Opercularis,Surface Area,mm2,aparc.stats,Surface Area (aparc.stats) of RightParsOpercularis
+ST104TA,Right Pars Opercularis - Thickness Average (ST104TA),Right Pars Opercularis,Thickness Average,mm,aparc.stats,Thickness Average (aparc.stats) of RightParsOpercularis
+ST104TS,Right Pars Opercularis - Thickness SD (ST104TS),Right Pars Opercularis,Thickness Standard Deviation,mm,aparc.stats,Thickness Stardard Deviation (aparc.stats) of RightParsOpercularis
+ST105CV,Right Pars Orbitalis - Cortical Volume (ST105CV),Right Pars Orbitalis,Cortical Volume,mm3,aparc.stats,Cortical Volume (aparc.stats) of RightParsOrbitalis
+ST105SA,Right Pars Orbitalis - Surface Area (ST105SA),Right Pars Orbitalis,Surface Area,mm2,aparc.stats,Surface Area (aparc.stats) of RightParsOrbitalis
+ST105TA,Right Pars Orbitalis - Thickness Average (ST105TA),Right Pars Orbitalis,Thickness Average,mm,aparc.stats,Thickness Average (aparc.stats) of RightParsOrbitalis
+ST105TS,Right Pars Orbitalis - Thickness SD (ST105TS),Right Pars Orbitalis,Thickness Standard Deviation,mm,aparc.stats,Thickness Stardard Deviation (aparc.stats) of RightParsOrbitalis
+ST106CV,Right Pars Triangularis - Cortical Volume (ST106CV),Right Pars Triangularis,Cortical Volume,mm3,aparc.stats,Cortical Volume (aparc.stats) of RightParsTriangularis
+ST106SA,Right Pars Triangularis - Surface Area (ST106SA),Right Pars Triangularis,Surface Area,mm2,aparc.stats,Surface Area (aparc.stats) of RightParsTriangularis
+ST106TA,Right Pars Triangularis - Thickness Average (ST106TA),Right Pars Triangularis,Thickness Average,mm,aparc.stats,Thickness Average (aparc.stats) of RightParsTriangularis
+ST106TS,Right Pars Triangularis - Thickness SD (ST106TS),Right Pars Triangularis,Thickness Standard Deviation,mm,aparc.stats,Thickness Stardard Deviation (aparc.stats) of RightParsTriangularis
+ST107CV,Right Pericalcarine - Cortical Volume (ST107CV),Right Pericalcarine,Cortical Volume,mm3,aparc.stats,Cortical Volume (aparc.stats) of RightPericalcarine
+ST107SA,Right Pericalcarine - Surface Area (ST107SA),Right Pericalcarine,Surface Area,mm2,aparc.stats,Surface Area (aparc.stats) of RightPericalcarine
+ST107TA,Right Pericalcarine - Thickness Average (ST107TA),Right Pericalcarine,Thickness Average,mm,aparc.stats,Thickness Average (aparc.stats) of RightPericalcarine
+ST107TS,Right Pericalcarine - Thickness SD (ST107TS),Right Pericalcarine,Thickness Standard Deviation,mm,aparc.stats,Thickness Stardard Deviation (aparc.stats) of RightPericalcarine
+ST108CV,Right Postcentral - Cortical Volume (ST108CV),Right Postcentral,Cortical Volume,mm3,aparc.stats,Cortical Volume (aparc.stats) of RightPostcentral
+ST108SA,Right Postcentral - Surface Area (ST108SA),Right Postcentral,Surface Area,mm2,aparc.stats,Surface Area (aparc.stats) of RightPostcentral
+ST108TA,Right Postcentral - Thickness Average (ST108TA),Right Postcentral,Thickness Average,mm,aparc.stats,Thickness Average (aparc.stats) of RightPostcentral
+ST108TS,Right Postcentral - Thickness SD (ST108TS),Right Postcentral,Thickness Standard Deviation,mm,aparc.stats,Thickness Stardard Deviation (aparc.stats) of RightPostcentral
+ST109CV,Right Posterior Cingulate - Cortical Volume (ST109CV),Right Posterior Cingulate,Cortical Volume,mm3,aparc.stats,Cortical Volume (aparc.stats) of RightPosteriorCingulate
+ST109SA,Right Posterior Cingulate - Surface Area (ST109SA),Right Posterior Cingulate,Surface Area,mm2,aparc.stats,Surface Area (aparc.stats) of RightPosteriorCingulate
+ST109TA,Right Posterior Cingulate - Thickness Average (ST109TA),Right Posterior Cingulate,Thickness Average,mm,aparc.stats,Thickness Average (aparc.stats) of RightPosteriorCingulate
+ST109TS,Right Posterior Cingulate - Thickness SD (ST109TS),Right Posterior Cingulate,Thickness Standard Deviation,mm,aparc.stats,Thickness Stardard Deviation (aparc.stats) of RightPosteriorCingulate
+ST110CV,Right Precentral - Cortical Volume (ST110CV),Right Precentral,Cortical Volume,mm3,aparc.stats,Cortical Volume (aparc.stats) of RightPrecentral
+ST110SA,Right Precentral - Surface Area (ST110SA),Right Precentral,Surface Area,mm2,aparc.stats,Surface Area (aparc.stats) of RightPrecentral
+ST110TA,Right Precentral - Thickness Average (ST110TA),Right Precentral,Thickness Average,mm,aparc.stats,Thickness Average (aparc.stats) of RightPrecentral
+ST110TS,Right Precentral - Thickness SD (ST110TS),Right Precentral,Thickness Standard Deviation,mm,aparc.stats,Thickness Stardard Deviation (aparc.stats) of RightPrecentral
+ST111CV,Right Precuneus - Cortical Volume (ST111CV),Right Precuneus,Cortical Volume,mm3,aparc.stats,Cortical Volume (aparc.stats) of RightPrecuneus
+ST111SA,Right Precuneus - Surface Area (ST111SA),Right Precuneus,Surface Area,mm2,aparc.stats,Surface Area (aparc.stats) of RightPrecuneus
+ST111TA,Right Precuneus - Thickness Average (ST111TA),Right Precuneus,Thickness Average,mm,aparc.stats,Thickness Average (aparc.stats) of RightPrecuneus
+ST111TS,Right Precuneus - Thickness SD (ST111TS),Right Precuneus,Thickness Standard Deviation,mm,aparc.stats,Thickness Stardard Deviation (aparc.stats) of RightPrecuneus
+ST112SV,Right Putamen - Volume (ST112SV),Right Putamen,Subcortical Volume,mm3,aseg.stats,Subcortical Volume (aseg.stats) of RightPutamen
+ST113CV,Right Rostral Anterior Cingulate - Cortical Volume (ST113CV),Right Rostral Anterior Cingulate,Cortical Volume,mm3,aparc.stats,Cortical Volume (aparc.stats) of RightRostralAnteriorCingulate
+ST113SA,Right Rostral Anterior Cingulate - Surface Area (ST113SA),Right Rostral Anterior Cingulate,Surface Area,mm2,aparc.stats,Surface Area (aparc.stats) of RightRostralAnteriorCingulate
+ST113TA,Right Rostral Anterior Cingulate - Thickness Average (ST113TA),Right Rostral Anterior Cingulate,Thickness Average,mm,aparc.stats,Thickness Average (aparc.stats) of RightRostralAnteriorCingulate
+ST113TS,Right Rostral Anterior Cingulate - Thickness SD (ST113TS),Right Rostral Anterior Cingulate,Thickness Standard Deviation,mm,aparc.stats,Thickness Stardard Deviation (aparc.stats) of RightRostralAnteriorCingulate
+ST114CV,Right Rostral Middle Frontal - Cortical Volume (ST114CV),Right Rostral Middle Frontal,Cortical Volume,mm3,aparc.stats,Cortical Volume (aparc.stats) of RightRostralMiddleFrontal
+ST114SA,Right Rostral Middle Frontal - Surface Area (ST114SA),Right Rostral Middle Frontal,Surface Area,mm2,aparc.stats,Surface Area (aparc.stats) of RightRostralMiddleFrontal
+ST114TA,Right Rostral Middle Frontal - Thickness Average (ST114TA),Right Rostral Middle Frontal,Thickness Average,mm,aparc.stats,Thickness Average (aparc.stats) of RightRostralMiddleFrontal
+ST114TS,Right Rostral Middle Frontal - Thickness SD (ST114TS),Right Rostral Middle Frontal,Thickness Standard Deviation,mm,aparc.stats,Thickness Stardard Deviation (aparc.stats) of RightRostralMiddleFrontal
+ST115CV,Right Superior Frontal - Cortical Volume (ST115CV),Right Superior Frontal,Cortical Volume,mm3,aparc.stats,Cortical Volume (aparc.stats) of RightSuperiorFrontal
+ST115SA,Right Superior Frontal - Surface Area (ST115SA),Right Superior Frontal,Surface Area,mm2,aparc.stats,Surface Area (aparc.stats) of RightSuperiorFrontal
+ST115TA,Right Superior Frontal - Thickness Average (ST115TA),Right Superior Frontal,Thickness Average,mm,aparc.stats,Thickness Average (aparc.stats) of RightSuperiorFrontal
+ST115TS,Right Superior Frontal - Thickness SD (ST115TS),Right Superior Frontal,Thickness Standard Deviation,mm,aparc.stats,Thickness Stardard Deviation (aparc.stats) of RightSuperiorFrontal
+ST116CV,Right Superior Parietal - Cortical Volume (ST116CV),Right Superior Parietal,Cortical Volume,mm3,aparc.stats,Cortical Volume (aparc.stats) of RightSuperiorParietal
+ST116SA,Right Superior Parietal - Surface Area (ST116SA),Right Superior Parietal,Surface Area,mm2,aparc.stats,Surface Area (aparc.stats) of RightSuperiorParietal
+ST116TA,Right Superior Parietal - Thickness Average (ST116TA),Right Superior Parietal,Thickness Average,mm,aparc.stats,Thickness Average (aparc.stats) of RightSuperiorParietal
+ST116TS,Right Superior Parietal - Thickness SD (ST116TS),Right Superior Parietal,Thickness Standard Deviation,mm,aparc.stats,Thickness Stardard Deviation (aparc.stats) of RightSuperiorParietal
+ST117CV,Right Superior Temporal - Cortical Volume (ST117CV),Right Superior Temporal,Cortical Volume,mm3,aparc.stats,Cortical Volume (aparc.stats) of RightSuperiorTemporal
+ST117SA,Right Superior Temporal - Surface Area (ST117SA),Right Superior Temporal,Surface Area,mm2,aparc.stats,Surface Area (aparc.stats) of RightSuperiorTemporal
+ST117TA,Right Superior Temporal - Thickness Average (ST117TA),Right Superior Temporal,Thickness Average,mm,aparc.stats,Thickness Average (aparc.stats) of RightSuperiorTemporal
+ST117TS,Right Superior Temporal - Thickness SD (ST117TS),Right Superior Temporal,Thickness Standard Deviation,mm,aparc.stats,Thickness Stardard Deviation (aparc.stats) of RightSuperiorTemporal
+ST118CV,Right Supramarginal - Cortical Volume (ST118CV),Right Supramarginal,Cortical Volume,mm3,aparc.stats,Cortical Volume (aparc.stats) of RightSupramarginal
+ST118SA,Right Supramarginal - Surface Area (ST118SA),Right Supramarginal,Surface Area,mm2,aparc.stats,Surface Area (aparc.stats) of RightSupramarginal
+ST118TA,Right Supramarginal - Thickness Average (ST118TA),Right Supramarginal,Thickness Average,mm,aparc.stats,Thickness Average (aparc.stats) of RightSupramarginal
+ST118TS,Right Supramarginal - Thickness SD (ST118TS),Right Supramarginal,Thickness Standard Deviation,mm,aparc.stats,Thickness Stardard Deviation (aparc.stats) of RightSupramarginal
+ST119CV,Right Temporal Pole - Cortical Volume (ST119CV),Right Temporal Pole,Cortical Volume,mm3,aparc.stats,Cortical Volume (aparc.stats) of RightTemporalPole
+ST119SA,Right Temporal Pole - Surface Area (ST119SA),Right Temporal Pole,Surface Area,mm2,aparc.stats,Surface Area (aparc.stats) of RightTemporalPole
+ST119TA,Right Temporal Pole - Thickness Average (ST119TA),Right Temporal Pole,Thickness Average,mm,aparc.stats,Thickness Average (aparc.stats) of RightTemporalPole
+ST119TS,Right Temporal Pole - Thickness SD (ST119TS),Right Temporal Pole,Thickness Standard Deviation,mm,aparc.stats,Thickness Stardard Deviation (aparc.stats) of RightTemporalPole
+ST120SV,Right Thalamus - Volume (ST120SV),Right Thalamus,Subcortical Volume,mm3,aseg.stats,Subcortical Volume (aseg.stats) of RightThalamus
+ST121CV,Right Transverse Temporal - Cortical Volume (ST121CV),Right Transverse Temporal,Cortical Volume,mm3,aparc.stats,Cortical Volume (aparc.stats) of RightTransverseTemporal
+ST121SA,Right Transverse Temporal - Surface Area (ST121SA),Right Transverse Temporal,Surface Area,mm2,aparc.stats,Surface Area (aparc.stats) of RightTransverseTemporal
+ST121TA,Right Transverse Temporal - Thickness Average (ST121TA),Right Transverse Temporal,Thickness Average,mm,aparc.stats,Thickness Average (aparc.stats) of RightTransverseTemporal
+ST121TS,Right Transverse Temporal - Thickness SD (ST121TS),Right Transverse Temporal,Thickness Standard Deviation,mm,aparc.stats,Thickness Stardard Deviation (aparc.stats) of RightTransverseTemporal
+ST124SV,Right Ventral DC - Volume (ST124SV),Right Ventral DC,Subcortical Volume,mm3,aseg.stats,Subcortical Volume (aseg.stats) of RightVentralDC
+ST125SV,Right Vessel - Volume (ST125SV),Right Vessel,Subcortical Volume,mm3,aseg.stats,Subcortical Volume (aseg.stats) of RightVessel
+ST127SV,Third Ventricle - Volume (ST127SV),Third Ventricle,Subcortical Volume,mm3,aseg.stats,Subcortical Volume (aseg.stats) of ThirdVentricle
+ST128SV,White Matter Hypointensities - Volume (ST128SV),White Matter Hypointensities,Subcortical Volume,mm3,aseg.stats,Subcortical Volume (aseg.stats) of WMHypoIntensities
+ST129CV,Left Insula - Cortical Volume (ST129CV),Left Insula,Cortical Volume,mm3,aparc.stats,Cortical Volume (aparc.stats) of LeftInsula
+ST129SA,Left Insula - Surface Area (ST129SA),Left Insula,Surface Area,mm2,aparc.stats,Surface Area (aparc.stats) of LeftInsula
+ST129TA,Left Insula - Thickness Average (ST129TA),Left Insula,Thickness Average,mm,aparc.stats,Thickness Average (aparc.stats) of LeftInsula
+ST129TS,Left Insula - Thickness SD (ST129TS),Left Insula,Thickness Standard Deviation,mm,aparc.stats,Thickness Stardard Deviation (aparc.stats) of LeftInsula
+ST130CV,Right Insula - Cortical Volume (ST130CV),Right Insula,Cortical Volume,mm3,aparc.stats,Cortical Volume (aparc.stats) of RightInsula
+ST130SA,Right Insula - Surface Area (ST130SA),Right Insula,Surface Area,mm2,aparc.stats,Surface Area (aparc.stats) of RightInsula
+ST130TA,Right Insula - Thickness Average (ST130TA),Right Insula,Thickness Average,mm,aparc.stats,Thickness Average (aparc.stats) of RightInsula
+ST130TS,Right Insula - Thickness SD (ST130TS),Right Insula,Thickness Standard Deviation,mm,aparc.stats,Thickness Stardard Deviation (aparc.stats) of RightInsula
+ST147SV,Left Cortical GM - Volume (ST147SV),Left Cortical GM,Subcortical Volume,mm3,aseg.stats,Subcortical Volume (aseg.stats) of LeftCorticalGM
+ST148SV,Right Cortical GM - Volume (ST148SV),Right Cortical GM,Subcortical Volume,mm3,aseg.stats,Subcortical Volume (aseg.stats) of RightCorticalGM
+ST149SV,Cortical GM - Volume (ST149SV),Cortical GM,Subcortical Volume,mm3,aseg.stats,Subcortical Volume (aseg.stats) of CorticalGM
+ST150SV,Left Cortical WM - Volume (ST150SV),Left Cortical WM,Subcortical Volume,mm3,aseg.stats,Subcortical Volume (aseg.stats) of LeftCorticalWM
+ST151SV,Right Cortical WM - Volume (ST151SV),Right Cortical WM,Subcortical Volume,mm3,aseg.stats,Subcortical Volume (aseg.stats) of RightCorticalWM
+ST152SV,Cortical WM - Volume (ST152SV),Cortical WM,Subcortical Volume,mm3,aseg.stats,Subcortical Volume (aseg.stats) of CorticalWM
+ST153SV,Subcortical GM - Volume (ST153SV),Subcortical GM,Subcortical Volume,mm3,aseg.stats,Subcortical Volume (aseg.stats) of SubcorticalGM
+ST154SV,Total GM - Volume (ST154SV),Total GM,Subcortical Volume,mm3,aseg.stats,Subcortical Volume (aseg.stats) of TotalGM
+ST155SV,Supra Tentorial - Volume (ST155SV),Supra Tentorial,Subcortical Volume,mm3,aseg.stats,Subcortical Volume (aseg.stats) of SupraTentorial
