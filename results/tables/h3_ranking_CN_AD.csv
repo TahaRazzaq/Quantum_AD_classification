@@ -1,0 +1,7 @@
+split,noise,kendall_tau,ranking_clean,ranking_noisy
+field_strength,low,1.0,"['logreg', 'mlp', 'rbf_svm', 'vqc', 'vqc_reup']","['logreg', 'mlp', 'rbf_svm', 'vqc', 'vqc_reup']"
+field_strength,high,1.0,"['logreg', 'mlp', 'rbf_svm', 'vqc', 'vqc_reup']","['logreg', 'mlp', 'rbf_svm', 'vqc', 'vqc_reup']"
+paired,low,1.0,"['rbf_svm', 'mlp', 'logreg', 'vqc', 'vqc_reup']","['rbf_svm', 'mlp', 'logreg', 'vqc', 'vqc_reup']"
+paired,high,1.0,"['rbf_svm', 'mlp', 'logreg', 'vqc', 'vqc_reup']","['rbf_svm', 'mlp', 'logreg', 'vqc', 'vqc_reup']"
+leave_sites_out,low,1.0,"['rbf_svm', 'logreg', 'mlp', 'vqc', 'vqc_reup']","['rbf_svm', 'logreg', 'mlp', 'vqc', 'vqc_reup']"
+leave_sites_out,high,1.0,"['rbf_svm', 'logreg', 'mlp', 'vqc', 'vqc_reup']","['rbf_svm', 'logreg', 'mlp', 'vqc', 'vqc_reup']"

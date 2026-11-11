@@ -1,0 +1,16 @@
+split,model,dg,auc_id,auc_ood,gap,gap_change_vs_erm
+field_strength,rbf_svm,combat,0.935,0.877,0.058,-0.056
+field_strength,rbf_svm,erm,0.939,0.826,0.113,0.0
+field_strength,vqc,combat,0.905,0.84,0.065,-0.203
+field_strength,vqc,coral,0.92,0.652,0.267,-0.001
+field_strength,vqc,erm,0.921,0.653,0.268,0.0
+leave_sites_out,rbf_svm,combat,0.909,0.914,-0.005,-0.002
+leave_sites_out,rbf_svm,erm,0.916,0.919,-0.003,0.0
+leave_sites_out,vqc,combat,0.892,0.907,-0.016,-0.013
+leave_sites_out,vqc,coral,0.907,0.909,-0.003,-0.0
+leave_sites_out,vqc,erm,0.906,0.908,-0.003,0.0
+paired,rbf_svm,combat,0.945,0.96,-0.015,-0.038
+paired,rbf_svm,erm,0.953,0.93,0.023,0.0
+paired,vqc,combat,0.918,0.941,-0.022,-0.182
+paired,vqc,coral,0.947,0.808,0.139,-0.021
+paired,vqc,erm,0.949,0.789,0.16,0.0

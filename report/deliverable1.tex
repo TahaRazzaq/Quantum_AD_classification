@@ -1,0 +1,217 @@
+\documentclass[conference]{IEEEtran}
+\usepackage{amsmath,amssymb,booktabs,url}
+\usepackage[hidelinks]{hyperref}
+% Numbers that depend on the diagnosis/demographics join are filled in from
+% results/tables/ after the notebook has been run on the real labels.
+\newcommand{\tbd}[1]{\textbf{[#1]}}
+
+\begin{document}
+\title{Quantum Domain Generalization for Alzheimer's Classification (ADNI)\\
+\large Deliverable 1: Introduction and Methods}
+\author{\IEEEauthorblockN{Taha Razzaq (24030023), Umer Ashfaq (24280004)}}
+\maketitle
+
+\begin{abstract}
+We ask whether quantum classifiers lose less, the same, or more accuracy than
+parameter-matched classical classifiers when an Alzheimer's disease (AD) model
+trained on MRI-derived features from one set of scanners is tested on scanners
+it has never seen. This report describes the research question, the data
+pipeline, the fixed domain splits, the models and the evaluation protocol. The
+code and fixed folds are in the project repository.
+\end{abstract}
+
+\section{Introduction}
+Machine-learning models for AD are usually evaluated on random train/test
+splits that mix scanners and sites. A model deployed in a clinic, however,
+meets scanners, field strengths and acquisition protocols that were absent from
+its training data. Regional brain volumes from FreeSurfer shift systematically
+with field strength and site~\cite{fortin2018}, so in-domain accuracy
+overstates deployed accuracy. Domain generalization (DG) studies this setting:
+models are trained on source domains and evaluated on unseen target domains,
+with hyperparameters chosen on source data only~\cite{gulrajani2021}.
+
+Quantum classifiers, namely variational quantum circuits (VQCs) and quantum
+kernel methods~\cite{havlicek2019,schuld2019}, have been applied to AD
+classification on such mixed random splits. Generalization bounds for quantum
+models scale with the number of trainable gates rather than with the Hilbert
+space dimension~\cite{caro2022}, which suggests that they might generalize from
+little data. These bounds concern i.i.d.\ test data, and there is little
+evidence on how quantum models behave under distribution shift. A small,
+heavily constrained model could transfer better, or its limited expressivity
+and fixed encoding could make it more brittle when the input scale changes.
+
+\textbf{Research question.} Under scanner/site shift, is the generalization gap
+$\Delta = \mathrm{AUC}_{\mathrm{ID}} - \mathrm{AUC}_{\mathrm{OOD}}$ of quantum
+classifiers smaller than that of parameter-matched classical classifiers?
+\begin{itemize}
+\item \textbf{RQ1 (gap):} size of $\Delta$ for quantum vs.\ classical models.
+\item \textbf{RQ2 (DG):} do ComBat harmonization~\cite{fortin2018} and CORAL
+feature alignment~\cite{sun2016} shrink $\Delta$ for quantum models as they do
+for classical ones?
+\item \textbf{RQ3 (noise):} does depolarizing/readout noise change the model
+ranking under shift?
+\end{itemize}
+The hypotheses and their falsification thresholds (H1--H3) were fixed in the
+synopsis before any results were seen and are not changed here. A negative
+result is an acceptable outcome. The contribution is a controlled comparison in
+which every model sees the same features, folds and tuning budget.
+
+\section{Methods}
+\subsection{Data}
+We use the ADNI~\cite{jack2008} UCSF cross-sectional FreeSurfer 7.x table
+(ADNI1--4; 12{,}515 scans, 3{,}192 subjects, 73 sites). The table carries the
+field strength (4{,}480 scans at 1.5T, 8{,}035 at 3T), the site (prefix of
+\texttt{PTID}), the study phase and the FreeSurfer version (7.2.0; 7.4.1 for
+ADNI-4), so every domain label comes from one table and no raw MRI is
+processed. Diagnosis comes from the ADNI diagnostic summary (\texttt{DXSUM},
+harmonized \texttt{DIAGNOSIS}, falling back to \texttt{DXCURREN}/\texttt{DXCHANGE}),
+and sex and date of birth come from \texttt{PTDEMOG}.
+
+\textbf{Cleaning.} Scans with \texttt{OVERALLQC} or \texttt{HIPPOQC} $=$ Fail
+are dropped (191 scans), as are scans missing any feature region (209). We also
+drop scans whose intracranial volume lies outside 0.9--2.2\,L (249 scans, almost
+all 3T). Most of these have no UCSF QC rating and report an ICV of about
+2.5--4\,L while their regional volumes are normal, which would halve every
+ICV-normalized feature. For repeated scans of the same subject, visit and field
+strength, one scan is kept, preferring QC Pass and then the most recent image
+(413 removed). This leaves 11{,}453 scans, 11{,}393 of them with a diagnosis.
+
+\textbf{Joins.} Diagnosis is joined on \texttt{RID}+\texttt{VISCODE2}. Screening
+MRI codes (\texttt{sc}, \texttt{scmri}) fall back to the baseline diagnosis
+(\texttt{bl}), and any remaining scan takes the nearest diagnostic visit within
+180 days. Age is computed at the scan date.
+
+\textbf{Cohort.} The primary task is CN vs.\ AD. CN vs.\ impaired (MCI+AD) is
+the pre-registered fallback if AD counts are too small. Each subject
+contributes one scan, the earliest usable one, so no subject appears in more
+than one role, and visits are never spread across train and test. The only
+exception is the paired split below, where by design the same test subjects are
+scanned at both field strengths. This gives 1{,}715 subjects (1{,}243 CN, 472
+AD): 422 with a first scan at 1.5T (229 CN, 193 AD) and 1{,}293 at 3T (1{,}014
+CN, 279 AD).
+
+\textbf{Features.} Five bilateral regions named in the synopsis: hippocampus
+(\texttt{ST29SV}+\texttt{ST88SV}), entorhinal cortex (\texttt{ST24CV}+\texttt{ST83CV}),
+lateral ventricles (\texttt{ST37SV}+\texttt{ST96SV}), fusiform
+(\texttt{ST26CV}+\texttt{ST85CV}) and middle temporal gyrus
+(\texttt{ST40CV}+\texttt{ST99CV}). Each is the sum of the left and right volumes
+divided by intracranial volume (\texttt{ST10CV}). Age and sex are added, giving
+7 features and therefore 7 qubits. Median imputation, standardization and
+(optional, for the qubit ablation) PCA are fitted on the source training split
+only. z-scores are clipped to $[-3,3]$.
+
+\subsection{Domain splits}
+All folds are generated once with fixed seeds, written to
+\texttt{folds/folds\_CN\_AD.csv}, and checked automatically for subject leakage
+between roles. Every split has four roles: \emph{train} and \emph{val} (source),
+\emph{test\_id} (held-out source subjects) and \emph{test\_ood} (target).
+Validation is a stratified 20\% of the source training pool, and the in-domain
+test set is a stratified 20\% of the source subjects. Five seeds re-draw these
+partitions.
+\begin{itemize}
+\item \textbf{Field strength:} source = subjects whose first usable scan is
+1.5T; target = those whose first scan is 3T.
+\item \textbf{Paired 1.5T/3T:} 348 visits from 119 subjects (mainly ADNI-1)
+have both a 1.5T and a 3T scan (310 visits from 112 subjects after QC). For each subject we take the earliest paired
+visit. These subjects are held out. The model is trained on the remaining
+ADNI-1 1.5T subjects and tested on the paired subjects' 1.5T scans (ID) and 3T
+scans (OOD). The test people, visit and software are identical, so the gap is
+caused by the scanner alone. CIs use a paired bootstrap. The paired test set
+has 87 CN/AD subjects (41 CN, 46 AD), so the CN vs.\ impaired fallback is not
+needed.
+\item \textbf{Leave-sites-out:} the 73 sites are assigned to 5 groups with
+roughly equal subject counts by a deterministic, label-free greedy procedure.
+Each group in turn is the target, and the other four are the source (5 folds
+$\times$ 5 seeds).
+\end{itemize}
+\textbf{Known confound.} At the first visit, field strength is determined by
+study phase: all first-visit 1.5T scans are ADNI-1, and later phases start at
+3T. The field-strength split therefore mixes population and scanner effects. We
+report age, sex, diagnosis and 3T fraction per domain
+(\texttt{results/tables/demographics\_CN\_AD.csv}). The paired split removes
+this confound, and leave-sites-out is less tied to phase.
+
+\subsection{Models}
+All models are trained on identical features and folds. Quantum circuits are
+simulated in PennyLane~\cite{bergholm2018} (\texttt{default.qubit}, exact,
+noise-free unless stated).
+\begin{itemize}
+\item \textbf{VQC:} RY angle encoding ($\theta = z\pi/3$), followed by $L=3$
+hardware-efficient layers (three single-qubit rotations per qubit and a CNOT
+ring, i.e.\ \texttt{StronglyEntanglingLayers}). $\langle Z_i\rangle$ is measured
+on every qubit and fed to a linear readout. Parameters:
+$3\cdot7\cdot3 + 7 + 1 = 71$. Training uses Adam (learning rate 0.05, batch 64)
+on class-weighted binary cross-entropy, with early stopping on validation AUC
+(patience 12, at most 60 epochs).
+\item \textbf{Data re-uploading VQC~\cite{perezsalinas2020}:} the same circuit
+with the encoding repeated before every layer, so it has the same 71
+parameters. It tests whether a more expressive encoding helps or hurts
+transfer.
+\item \textbf{Quantum kernel SVM (QSVM):} ZZ feature map~\cite{havlicek2019}
+(2 repetitions, all qubit pairs), with inputs mapped to $\gamma\cdot[0,2\pi]$
+and the bandwidth $\gamma$ tuned. The fidelity kernel
+$k(x,x')=|\langle\phi(x)|\phi(x')\rangle|^2$ is computed from simulated
+statevectors (one circuit per sample) and used by a classically trained SVM.
+On hardware the kernel would need $O(n^2)$ circuits; we report both counts.
+\end{itemize}
+\textbf{Baselines.} Majority class (floor), logistic regression, RBF-SVM (the
+classical counterpart of the QSVM) and a parameter-matched MLP. The MLP is
+7--8--1 with tanh and 73 parameters, against 71 for the VQC; its width is
+chosen automatically to match whatever VQC size is used.
+
+\textbf{Tuning.} Each model's hyperparameters are chosen on the source
+validation split only~\cite{gulrajani2021}: C for logistic regression, C and
+$\gamma$ for the RBF-SVM, L2 strength and learning rate for the MLP, and C and
+bandwidth for the QSVM. The balanced-accuracy threshold is the Youden point on
+validation, so threshold drift under shift is part of the measured gap.
+
+\subsection{Domain generalization strategies (RQ2)}
+Each strategy is applied to the best quantum and the best classical model,
+selected on validation AUC, and compared against ERM (plain source training).
+\textbf{ComBat}~\cite{fortin2018}: parametric empirical-Bayes ComBat on the five
+regional features, with batch = scanner (site $\times$ field strength) and covariates age and sex, fitted on the
+source training split. Diagnosis is not a covariate because it is unknown for
+target scans. Sites never seen in training get location/scale estimates from
+their own unlabelled features (test-time and transductive; labels are never
+used), and we report it as such. \textbf{CORAL}~\cite{sun2016}: a penalty
+($\lambda=1$) on the difference between covariance matrices of the VQC's
+measured $\langle Z\rangle$ vector across source sub-domains (source sites
+grouped into three), added to the training loss.
+
+\subsection{Noise (RQ3)}
+Models are trained noise-free and evaluated on a mixed-state simulator
+(\texttt{default.mixed}). Depolarizing noise is applied to every qubit after
+each layer and readout bit-flips before measurement, at two levels, with 1000
+shots. H3 compares the OOD-AUC model ranking with and without noise (Kendall's
+$\tau$).
+
+\subsection{Evaluation}
+Metrics are AUC, balanced accuracy, $\Delta$, training time and circuit
+evaluations. For every run we compute 95\% bootstrap CIs over test subjects
+(1000 resamples) for AUC$_\mathrm{ID}$, AUC$_\mathrm{OOD}$ and $\Delta$:
+independent resampling of the two test sets, or a paired bootstrap for the
+paired split. H1 compares $\Delta_C-\Delta_Q$ between the best classical and
+best quantum model across all seeds and folds. \textbf{Validity check:} if the
+best classical model shows no gap on a split ($\Delta_C$ CI includes 0), that
+split is too weak to answer the question, and we report this and move to more
+distant site groups.
+
+\subsection{Status}
+The data pipeline, fixed folds, all baselines, the three quantum models, ComBat,
+CORAL and the noise model are implemented in \texttt{src/qad/} and orchestrated
+by \texttt{notebooks/01\_first\_pass.ipynb}. The first pass runs the classical
+baselines and the noise-free VQC, re-uploading VQC and QSVM on all splits and
+seeds. The results tables are written to \texttt{results/}.
+
+\begin{thebibliography}{9}
+\bibitem{havlicek2019} V.~Havl\'{i}\v{c}ek \emph{et al.}, ``Supervised learning with quantum-enhanced feature spaces,'' \emph{Nature}, vol.~567, 2019.
+\bibitem{schuld2019} M.~Schuld and N.~Killoran, ``Quantum machine learning in feature Hilbert spaces,'' \emph{Phys. Rev. Lett.}, vol.~122, 2019.
+\bibitem{perezsalinas2020} A.~P\'{e}rez-Salinas \emph{et al.}, ``Data re-uploading for a universal quantum classifier,'' \emph{Quantum}, vol.~4, 2020.
+\bibitem{caro2022} M.~C.~Caro \emph{et al.}, ``Generalization in quantum machine learning from few training data,'' \emph{Nat. Commun.}, vol.~13, 2022.
+\bibitem{gulrajani2021} I.~Gulrajani and D.~Lopez-Paz, ``In search of lost domain generalization,'' in \emph{Proc. ICLR}, 2021.
+\bibitem{sun2016} B.~Sun and K.~Saenko, ``Deep CORAL: Correlation alignment for deep domain adaptation,'' in \emph{ECCV Workshops}, 2016.
+\bibitem{fortin2018} J.-P.~Fortin \emph{et al.}, ``Harmonization of cortical thickness measurements across scanners and sites,'' \emph{NeuroImage}, vol.~167, 2018.
+\bibitem{jack2008} C.~R.~Jack \emph{et al.}, ``The Alzheimer's Disease Neuroimaging Initiative (ADNI): MRI methods,'' \emph{J. Magn. Reson. Imaging}, vol.~27, 2008.
+\bibitem{bergholm2018} V.~Bergholm \emph{et al.}, ``PennyLane: Automatic differentiation of hybrid quantum-classical computations,'' arXiv:1811.04968, 2018.
+\end{thebibliography}
+\end{document}

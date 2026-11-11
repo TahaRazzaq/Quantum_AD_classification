@@ -1,0 +1,6 @@
+,"scanner shift 3T-1.5T (mean, SD units)",SD of per-subject shift,CN->AD difference at 1.5T (SD units)
+hippocampus,0.55,0.48,-1.28
+entorhinal,0.21,0.5,-1.19
+lat_ventricle,0.2,0.34,0.7
+fusiform,0.95,0.66,-1.1
+mid_temporal,0.87,0.63,-1.19
