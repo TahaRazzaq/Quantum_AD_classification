@@ -56,15 +56,18 @@ def run_one(scans, folds, split, fold, seed, model, task="CN_AD", dg="erm",
             X["train"], y["train"], X["val"], y["val"], n_layers=L, reupload=(model == "vqc_reup"),
             seed=seed, epochs=cfg.get("epochs", 60), lr=cfg.get("lr", 0.05),
             batch=cfg.get("batch", 64), patience=cfg.get("patience", 12),
-            coral_lambda=cfg.get("coral_lambda", 1.0) if dg == "coral" else 0.0, dom_tr=dom)
-        info["hparams"] = {"n_layers": L, "lr": cfg.get("lr", 0.05)}
+            coral_lambda=cfg.get("coral_lambda", 1.0) if dg == "coral" else 0.0, dom_tr=dom,
+            encoding=cfg.get("encoding", "sym"))
+        info["hparams"] = {"n_layers": L, "lr": cfg.get("lr", 0.05), "encoding": cfg.get("encoding", "sym")}
         extra["val_hist"] = info.pop("val_hist")
         score = lambda Z: quantum.vqc_score(m, Z)
         if cfg.get("noise"):
             extra["noisy_model"] = m
     elif model == "qsvm":
         m, info = quantum.fit_qsvm(X["train"], y["train"], X["val"], y["val"],
-                                   max_train=cfg.get("qsvm_max_train"), seed=seed)
+                                   max_train=cfg.get("qsvm_max_train"), seed=seed,
+                                   reps=cfg.get("qsvm_reps", 2), input_map=cfg.get("qsvm_map", "linear"),
+                                   grid=cfg.get("qsvm_grid", quantum.QSVM_GRID))
         score = lambda Z: quantum.qsvm_score(m, Z)
     else:
         raise KeyError(model)

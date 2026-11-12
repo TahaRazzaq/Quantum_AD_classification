@@ -1,0 +1,4 @@
+split,best_Q,best_C,auc_ood_Q,auc_ood_C,gap_Q,gap_C,dC_minus_dQ,ci_lo,ci_hi,n_runs
+field_strength,qsvm*,rbf_svm,0.763,0.826,0.147,0.113,-0.034,-0.063,-0.001,5
+leave_sites_out,vqc*,rbf_svm,0.917,0.919,-0.002,-0.003,-0.001,-0.004,0.001,25
+paired,qsvm*,rbf_svm,0.865,0.93,0.081,0.023,-0.059,-0.186,0.021,5

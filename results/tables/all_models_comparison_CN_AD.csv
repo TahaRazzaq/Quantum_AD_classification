@@ -1,0 +1,34 @@
+model,family,split,n_runs,auc_id,auc_ood,gap,gap_sd,ood_sd
+logistic regression,Classical,paired,5,0.941,0.932,0.008,0.004,0.001
+logistic regression,Classical,field_strength,5,0.934,0.902,0.031,0.028,0.008
+logistic regression,Classical,leave_sites_out,25,0.917,0.918,-0.001,0.025,0.011
+RBF-SVM,Classical,paired,5,0.953,0.93,0.023,0.023,0.02
+RBF-SVM,Classical,field_strength,5,0.939,0.826,0.113,0.063,0.046
+RBF-SVM,Classical,leave_sites_out,25,0.916,0.919,-0.003,0.025,0.012
+MLP (73 params),Classical,paired,5,0.946,0.929,0.018,0.019,0.017
+MLP (73 params),Classical,field_strength,5,0.938,0.89,0.047,0.014,0.009
+MLP (73 params),Classical,leave_sites_out,25,0.916,0.917,-0.001,0.027,0.011
+VQC,Quantum (original),paired,5,0.949,0.789,0.16,0.017,0.017
+VQC,Quantum (original),field_strength,5,0.921,0.653,0.268,0.025,0.028
+VQC,Quantum (original),leave_sites_out,25,0.906,0.908,-0.003,0.026,0.013
+re-uploading VQC,Quantum (original),paired,5,0.891,0.729,0.162,0.024,0.015
+re-uploading VQC,Quantum (original),field_strength,5,0.839,0.567,0.271,0.039,0.022
+re-uploading VQC,Quantum (original),leave_sites_out,25,0.817,0.818,-0.001,0.033,0.025
+QSVM,Quantum (original),paired,5,0.953,0.749,0.204,0.036,0.031
+QSVM,Quantum (original),field_strength,5,0.91,0.613,0.296,0.054,0.027
+QSVM,Quantum (original),leave_sites_out,25,0.891,0.897,-0.006,0.03,0.016
+VQC*,"Quantum (fixed encoding, val-selected)",paired,5,0.947,0.941,0.005,0.011,0.011
+VQC*,"Quantum (fixed encoding, val-selected)",field_strength,5,0.934,0.784,0.15,0.091,0.087
+VQC*,"Quantum (fixed encoding, val-selected)",leave_sites_out,25,0.915,0.917,-0.002,0.026,0.012
+re-uploading VQC*,"Quantum (fixed encoding, val-selected)",paired,5,0.952,0.865,0.086,0.02,0.02
+re-uploading VQC*,"Quantum (fixed encoding, val-selected)",field_strength,5,0.89,0.681,0.21,0.051,0.055
+re-uploading VQC*,"Quantum (fixed encoding, val-selected)",leave_sites_out,25,0.905,0.907,-0.002,0.03,0.017
+QSVM*,"Quantum (fixed encoding, val-selected)",paired,5,0.947,0.865,0.081,0.148,0.15
+QSVM*,"Quantum (fixed encoding, val-selected)",field_strength,5,0.91,0.763,0.147,0.078,0.084
+QSVM*,"Quantum (fixed encoding, val-selected)",leave_sites_out,25,0.915,0.916,-0.001,0.027,0.012
+RBF-SVM + ComBat,+ ComBat,paired,5,0.945,0.96,-0.015,0.009,0.005
+RBF-SVM + ComBat,+ ComBat,field_strength,5,0.935,0.877,0.058,0.033,0.017
+RBF-SVM + ComBat,+ ComBat,leave_sites_out,25,0.909,0.914,-0.005,0.023,0.009
+VQC + ComBat,+ ComBat,paired,5,0.918,0.941,-0.022,0.022,0.01
+VQC + ComBat,+ ComBat,field_strength,5,0.905,0.84,0.065,0.026,0.013
+VQC + ComBat,+ ComBat,leave_sites_out,25,0.892,0.907,-0.016,0.027,0.013

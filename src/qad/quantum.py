@@ -63,17 +63,36 @@ def make_qnode(n, L, reupload, noise=None, shots=None):
     return noisy
 
 
+ENCODINGS = {
+    # z (clipped z-score in [-3, 3]) -> rotation angle
+    "sym": "z*pi/3 in [-pi, pi]: the two ends wrap onto the same state (original)",
+    "half": "(z+3)*pi/6 in [0, pi]: linear, no wrap",
+    "arctan": "pi/2 + arctan(z) in (0, pi): bounded, saturating, no wrap",
+}
+
+
+def encode(X, encoding="sym", clip=3.0):
+    x = torch.as_tensor(X, dtype=torch.float64)
+    if encoding == "sym":
+        return x * (np.pi / clip)
+    if encoding == "half":
+        return (x + clip) * (np.pi / (2 * clip))
+    if encoding == "arctan":
+        return np.pi / 2 + torch.atan(x)
+    raise KeyError(encoding)
+
+
 class VQC(torch.nn.Module):
-    def __init__(self, n, L, reupload=False, seed=0, clip=3.0):
+    def __init__(self, n, L, reupload=False, seed=0, clip=3.0, encoding="sym"):
         super().__init__()
         g = torch.Generator().manual_seed(seed)
-        self.n, self.L, self.reupload, self.scale = n, L, reupload, np.pi / clip
+        self.n, self.L, self.reupload, self.clip, self.encoding = n, L, reupload, clip, encoding
         self.w = torch.nn.Parameter(0.1 * torch.randn(L, n, 3, generator=g, dtype=torch.float64))
         self.head = torch.nn.Linear(n, 1).double()
         self.qnode = make_qnode(n, L, reupload)
 
     def expvals(self, X, qnode=None):
-        x = torch.as_tensor(X, dtype=torch.float64) * self.scale
+        x = encode(X, self.encoding, self.clip)
         out = (qnode or self.qnode)(x, self.w)
         return torch.stack(out, dim=-1)          # (B, n)
 
@@ -101,11 +120,11 @@ def coral_loss(feats, domains):
 
 
 def train_vqc(Xtr, ytr, Xva, yva, n_layers=3, reupload=False, seed=0, epochs=60,
-              lr=0.05, batch=64, patience=12, coral_lambda=0.0, dom_tr=None):
+              lr=0.05, batch=64, patience=12, coral_lambda=0.0, dom_tr=None, encoding="sym"):
     """Adam on class-weighted BCE; early stopping on validation AUC."""
     torch.manual_seed(seed)
     n = Xtr.shape[1]
-    m = VQC(n, n_layers, reupload, seed)
+    m = VQC(n, n_layers, reupload, seed, encoding=encoding)
     opt = torch.optim.Adam(m.parameters(), lr=lr)
     ytr_t = torch.as_tensor(ytr, dtype=torch.float64)
     pw = torch.tensor((ytr == 0).sum() / max((ytr == 1).sum(), 1), dtype=torch.float64)
@@ -153,7 +172,7 @@ def vqc_score(m, X, noise=None, shots=None):
 
 
 # ---------------------------------------------------------------- QSVM
-def zz_states(X, gamma=1.0, reps=2):
+def zz_states(X, gamma=1.0, reps=2, input_map="linear"):
     """Statevectors of the ZZ feature map; one circuit per sample (noise-free)."""
     n = X.shape[1]
     dev = qml.device("default.qubit", wires=n)
@@ -170,7 +189,13 @@ def zz_states(X, gamma=1.0, reps=2):
         return qml.state()
 
     # map clipped z-scores in [-3, 3] to [0, 2*pi] * gamma (bandwidth)
-    x = gamma * (np.asarray(X) + 3.0) / 6.0 * 2 * np.pi
+    z = np.asarray(X)
+    if input_map == "linear":
+        x = gamma * (z + 3.0) / 6.0 * 2 * np.pi
+    elif input_map == "arctan":         # bounded, saturating map to gamma * (0, 2*pi)
+        x = gamma * 2 * (np.pi / 2 + np.arctan(z))
+    else:
+        raise KeyError(input_map)
     return np.asarray(fm(x))
 
 
@@ -181,14 +206,14 @@ def fidelity_kernel(SA, SB):
 QSVM_GRID = {"gamma": [0.05, 0.1, 0.2, 0.5, 1.0], "C": [0.1, 1, 10]}
 
 
-def fit_qsvm(Xtr, ytr, Xva, yva, max_train=None, seed=0, grid=QSVM_GRID):
+def fit_qsvm(Xtr, ytr, Xva, yva, max_train=None, seed=0, grid=QSVM_GRID, reps=2, input_map="linear"):
     rng = np.random.default_rng(seed)
     if max_train and len(Xtr) > max_train:     # O(n^2) kernel fallback (synopsis)
         idx = rng.choice(len(Xtr), max_train, replace=False)
         Xtr, ytr = Xtr[idx], ytr[idx]
     t0, best = time.time(), (-np.inf, None)
     for g in grid["gamma"]:
-        Str, Sva = zz_states(Xtr, g), zz_states(Xva, g)
+        Str, Sva = zz_states(Xtr, g, reps, input_map), zz_states(Xva, g, reps, input_map)
         Ktr, Kva = fidelity_kernel(Str, Str), fidelity_kernel(Sva, Str)
         for C in grid["C"]:
             svm = SVC(kernel="precomputed", C=C, class_weight="balanced").fit(Ktr, ytr)
@@ -203,10 +228,10 @@ def fit_qsvm(Xtr, ytr, Xva, yva, max_train=None, seed=0, grid=QSVM_GRID):
             "circuit_evals": int(len(grid["gamma"]) * (n + len(Xva))),
             "hw_kernel_circuits": int(n * (n - 1) / 2),
             "n_params": int(p["svm"].n_support_.sum()) + 1}
-    model = {"gamma": p["gamma"], "svm": p["svm"], "Str": p["Str"]}
+    model = {"gamma": p["gamma"], "svm": p["svm"], "Str": p["Str"], "reps": reps, "input_map": input_map}
     return model, info
 
 
 def qsvm_score(model, X):
-    S = zz_states(X, model["gamma"])
+    S = zz_states(X, model["gamma"], model.get("reps", 2), model.get("input_map", "linear"))
     return model["svm"].decision_function(fidelity_kernel(S, model["Str"]))
