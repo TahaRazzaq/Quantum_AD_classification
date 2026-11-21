@@ -1,0 +1,51 @@
+pair,what,split,N,dAUC_ood,lo,hi
+QSVM fidelity r1-arctan vs RBF-SVM,quantum kernel vs RBF kernel,paired,20,0.011,0.001,0.021
+QSVM fidelity r1-arctan vs RBF-SVM,quantum kernel vs RBF kernel,paired,40,0.001,-0.006,0.009
+QSVM fidelity r1-arctan vs RBF-SVM,quantum kernel vs RBF kernel,paired,80,0.001,-0.012,0.015
+QSVM fidelity r1-arctan vs RBF-SVM,quantum kernel vs RBF kernel,paired,160,0.016,0.006,0.027
+QSVM fidelity r1-arctan vs RBF-SVM,quantum kernel vs RBF kernel,paired,full,0.005,-0.011,0.021
+QSVM fidelity r1-arctan vs RBF-SVM,quantum kernel vs RBF kernel,field_strength,20,0.087,0.079,0.096
+QSVM fidelity r1-arctan vs RBF-SVM,quantum kernel vs RBF kernel,field_strength,40,0.093,0.085,0.101
+QSVM fidelity r1-arctan vs RBF-SVM,quantum kernel vs RBF kernel,field_strength,80,0.05,0.042,0.057
+QSVM fidelity r1-arctan vs RBF-SVM,quantum kernel vs RBF kernel,field_strength,160,-0.001,-0.007,0.005
+QSVM fidelity r1-arctan vs RBF-SVM,quantum kernel vs RBF kernel,field_strength,full,-0.014,-0.023,-0.007
+VQC L=3 vs MLP sklearn (73),VQC vs 73-param MLP,paired,20,-0.061,-0.083,-0.04
+VQC L=3 vs MLP sklearn (73),VQC vs 73-param MLP,paired,40,-0.009,-0.025,0.009
+VQC L=3 vs MLP sklearn (73),VQC vs 73-param MLP,paired,80,0.0,-0.01,0.011
+VQC L=3 vs MLP sklearn (73),VQC vs 73-param MLP,paired,160,-0.001,-0.015,0.013
+VQC L=3 vs MLP sklearn (73),VQC vs 73-param MLP,paired,full,-0.002,-0.018,0.014
+VQC L=3 vs MLP sklearn (73),VQC vs 73-param MLP,field_strength,20,-0.049,-0.057,-0.042
+VQC L=3 vs MLP sklearn (73),VQC vs 73-param MLP,field_strength,40,-0.061,-0.07,-0.053
+VQC L=3 vs MLP sklearn (73),VQC vs 73-param MLP,field_strength,80,-0.02,-0.027,-0.013
+VQC L=3 vs MLP sklearn (73),VQC vs 73-param MLP,field_strength,160,-0.081,-0.088,-0.073
+VQC L=3 vs MLP sklearn (73),VQC vs 73-param MLP,field_strength,full,-0.047,-0.055,-0.04
+tied VQC L=6 vs tied MLP d=6,weight-tied circuit (29 p) vs weight-tied MLP (76 p),paired,20,-0.033,-0.053,-0.012
+tied VQC L=6 vs tied MLP d=6,weight-tied circuit (29 p) vs weight-tied MLP (76 p),paired,40,-0.063,-0.088,-0.038
+tied VQC L=6 vs tied MLP d=6,weight-tied circuit (29 p) vs weight-tied MLP (76 p),paired,80,0.018,0.002,0.035
+tied VQC L=6 vs tied MLP d=6,weight-tied circuit (29 p) vs weight-tied MLP (76 p),paired,160,-0.005,-0.023,0.012
+tied VQC L=6 vs tied MLP d=6,weight-tied circuit (29 p) vs weight-tied MLP (76 p),paired,full,0.01,-0.013,0.034
+tied VQC L=6 vs tied MLP d=6,weight-tied circuit (29 p) vs weight-tied MLP (76 p),field_strength,20,0.013,0.002,0.025
+tied VQC L=6 vs tied MLP d=6,weight-tied circuit (29 p) vs weight-tied MLP (76 p),field_strength,40,-0.069,-0.079,-0.059
+tied VQC L=6 vs tied MLP d=6,weight-tied circuit (29 p) vs weight-tied MLP (76 p),field_strength,80,-0.012,-0.02,-0.004
+tied VQC L=6 vs tied MLP d=6,weight-tied circuit (29 p) vs weight-tied MLP (76 p),field_strength,160,-0.06,-0.069,-0.051
+tied VQC L=6 vs tied MLP d=6,weight-tied circuit (29 p) vs weight-tied MLP (76 p),field_strength,full,-0.008,-0.02,0.004
+reup-split L=6 vs reinject MLP d=3,split re-uploading vs input re-injection (post hoc),paired,20,0.012,-0.003,0.026
+reup-split L=6 vs reinject MLP d=3,split re-uploading vs input re-injection (post hoc),paired,40,0.011,0.003,0.02
+reup-split L=6 vs reinject MLP d=3,split re-uploading vs input re-injection (post hoc),paired,80,0.006,-0.002,0.016
+reup-split L=6 vs reinject MLP d=3,split re-uploading vs input re-injection (post hoc),paired,160,0.003,-0.002,0.008
+reup-split L=6 vs reinject MLP d=3,split re-uploading vs input re-injection (post hoc),paired,full,-0.001,-0.01,0.009
+reup-split L=6 vs reinject MLP d=3,split re-uploading vs input re-injection (post hoc),field_strength,20,-0.003,-0.008,0.002
+reup-split L=6 vs reinject MLP d=3,split re-uploading vs input re-injection (post hoc),field_strength,40,0.005,0.001,0.01
+reup-split L=6 vs reinject MLP d=3,split re-uploading vs input re-injection (post hoc),field_strength,80,-0.004,-0.008,-0.0
+reup-split L=6 vs reinject MLP d=3,split re-uploading vs input re-injection (post hoc),field_strength,160,-0.007,-0.01,-0.004
+reup-split L=6 vs reinject MLP d=3,split re-uploading vs input re-injection (post hoc),field_strength,full,-0.004,-0.007,-0.001
+QSVM fidelity r1-arctan vs logreg,quantum kernel vs logistic regression,paired,20,0.005,-0.005,0.015
+QSVM fidelity r1-arctan vs logreg,quantum kernel vs logistic regression,paired,40,0.008,0.001,0.014
+QSVM fidelity r1-arctan vs logreg,quantum kernel vs logistic regression,paired,80,-0.006,-0.016,0.002
+QSVM fidelity r1-arctan vs logreg,quantum kernel vs logistic regression,paired,160,0.002,-0.008,0.012
+QSVM fidelity r1-arctan vs logreg,quantum kernel vs logistic regression,paired,full,0.003,-0.012,0.019
+QSVM fidelity r1-arctan vs logreg,quantum kernel vs logistic regression,field_strength,20,-0.023,-0.028,-0.017
+QSVM fidelity r1-arctan vs logreg,quantum kernel vs logistic regression,field_strength,40,-0.051,-0.057,-0.045
+QSVM fidelity r1-arctan vs logreg,quantum kernel vs logistic regression,field_strength,80,-0.056,-0.063,-0.05
+QSVM fidelity r1-arctan vs logreg,quantum kernel vs logistic regression,field_strength,160,-0.086,-0.094,-0.078
+QSVM fidelity r1-arctan vs logreg,quantum kernel vs logistic regression,field_strength,full,-0.091,-0.102,-0.08

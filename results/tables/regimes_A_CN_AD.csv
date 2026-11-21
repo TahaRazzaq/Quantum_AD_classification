@@ -1,0 +1,81 @@
+split,family,model,val_auc,auc_id,auc_ood,gap,ood_se,params,runs
+field_strength,Classical,MLP d=1,0.943,0.937,0.866,0.071,0.01,73.0,5
+field_strength,Classical,MLP d=2,0.945,0.933,0.872,0.061,0.014,76.0,5
+field_strength,Classical,MLP d=3,0.945,0.927,0.869,0.058,0.016,77.0,5
+field_strength,Classical,MLP d=4,0.943,0.934,0.88,0.054,0.015,64.0,5
+field_strength,Classical,MLP sklearn (73),0.939,0.938,0.89,0.047,0.004,73.0,5
+field_strength,Classical,RBF-SVM,0.952,0.939,0.826,0.113,0.021,113.0,5
+field_strength,Classical,logreg,0.936,0.934,0.902,0.031,0.004,8.0,5
+field_strength,Classical,reinject MLP d=2,0.946,0.933,0.891,0.042,0.012,61.0,5
+field_strength,Classical,reinject MLP d=3,0.94,0.933,0.901,0.032,0.003,59.0,5
+field_strength,Classical,tied MLP d=3,0.948,0.927,0.857,0.07,0.035,76.0,5
+field_strength,Classical,tied MLP d=6,0.946,0.906,0.841,0.064,0.027,76.0,5
+field_strength,Classical,tied reinject MLP d=6,0.942,0.936,0.895,0.041,0.006,61.0,5
+field_strength,Classical surrogate,Fourier RFF K=1,0.943,0.936,0.757,0.179,0.021,71.0,5
+field_strength,Classical surrogate,Fourier RFF K=2,0.896,0.893,0.641,0.252,0.037,71.0,5
+field_strength,Classical surrogate,Fourier RFF K=3,0.783,0.748,0.557,0.191,0.039,71.0,5
+field_strength,Classical surrogate,Fourier full K=1,0.935,0.941,0.759,0.182,0.013,2187.0,5
+field_strength,Classical surrogate,Fourier separable K=1,0.949,0.944,0.839,0.105,0.023,15.0,5
+field_strength,Classical surrogate,Fourier separable K=2,0.943,0.94,0.79,0.15,0.026,29.0,5
+field_strength,Classical surrogate,Fourier separable K=3,0.934,0.935,0.746,0.189,0.021,43.0,5
+field_strength,Quantum,VQC L=1,0.931,0.914,0.805,0.109,0.029,29.0,5
+field_strength,Quantum,VQC L=2,0.937,0.918,0.848,0.07,0.01,50.0,5
+field_strength,Quantum,VQC L=3,0.948,0.935,0.843,0.092,0.013,71.0,5
+field_strength,Quantum,VQC L=4,0.947,0.93,0.797,0.133,0.026,92.0,5
+field_strength,Quantum,VQC L=6,0.95,0.936,0.817,0.118,0.015,134.0,5
+field_strength,Quantum,reup-full L=2,0.934,0.912,0.694,0.218,0.014,50.0,5
+field_strength,Quantum,reup-full L=3,0.942,0.917,0.708,0.209,0.014,71.0,5
+field_strength,Quantum,reup-full L=6,0.922,0.921,0.694,0.226,0.008,134.0,5
+field_strength,Quantum,reup-split L=2,0.943,0.897,0.83,0.068,0.006,50.0,5
+field_strength,Quantum,reup-split L=3,0.943,0.926,0.881,0.045,0.008,71.0,5
+field_strength,Quantum,reup-split L=4,0.936,0.93,0.887,0.044,0.008,92.0,5
+field_strength,Quantum,reup-split L=6,0.937,0.935,0.897,0.038,0.006,134.0,5
+field_strength,Quantum,reup-split-train L=2,0.934,0.91,0.808,0.102,0.036,78.0,5
+field_strength,Quantum,reup-split-train L=3,0.945,0.929,0.814,0.115,0.033,113.0,5
+field_strength,Quantum,reup-split-train L=4,0.942,0.933,0.819,0.114,0.027,148.0,5
+field_strength,Quantum,reup-split-train L=6,0.945,0.934,0.817,0.118,0.025,218.0,5
+field_strength,Quantum,tied VQC L=3,0.931,0.921,0.86,0.061,0.017,29.0,5
+field_strength,Quantum,tied VQC L=6,0.948,0.937,0.834,0.103,0.015,29.0,5
+field_strength,Quantum,tied reup-split-train L=10,0.94,0.893,0.747,0.147,0.046,43.0,5
+field_strength,Quantum,tied reup-split-train L=3,0.936,0.919,0.836,0.083,0.016,43.0,5
+field_strength,Quantum,tied reup-split-train L=6,0.94,0.923,0.796,0.128,0.033,43.0,5
+paired,Classical,MLP d=1,0.941,0.943,0.938,0.005,0.002,73.0,5
+paired,Classical,MLP d=2,0.941,0.941,0.935,0.006,0.002,76.0,5
+paired,Classical,MLP d=3,0.939,0.944,0.933,0.011,0.005,77.0,5
+paired,Classical,MLP d=4,0.937,0.944,0.931,0.013,0.004,64.0,5
+paired,Classical,MLP sklearn (73),0.935,0.946,0.929,0.018,0.008,73.0,5
+paired,Classical,RBF-SVM,0.939,0.953,0.93,0.023,0.009,119.0,5
+paired,Classical,logreg,0.934,0.941,0.932,0.008,0.001,8.0,5
+paired,Classical,reinject MLP d=2,0.94,0.941,0.933,0.009,0.001,61.0,5
+paired,Classical,reinject MLP d=3,0.946,0.94,0.94,0.0,0.003,59.0,5
+paired,Classical,tied MLP d=3,0.941,0.941,0.933,0.008,0.002,76.0,5
+paired,Classical,tied MLP d=6,0.946,0.939,0.908,0.031,0.012,76.0,5
+paired,Classical,tied reinject MLP d=6,0.943,0.942,0.925,0.018,0.009,61.0,5
+paired,Classical surrogate,Fourier RFF K=1,0.941,0.948,0.878,0.071,0.016,71.0,5
+paired,Classical surrogate,Fourier RFF K=2,0.865,0.929,0.766,0.163,0.041,71.0,5
+paired,Classical surrogate,Fourier RFF K=3,0.733,0.805,0.632,0.173,0.045,71.0,5
+paired,Classical surrogate,Fourier full K=1,0.932,0.955,0.877,0.078,0.004,2187.0,5
+paired,Classical surrogate,Fourier separable K=1,0.941,0.953,0.939,0.014,0.006,15.0,5
+paired,Classical surrogate,Fourier separable K=2,0.941,0.951,0.928,0.023,0.01,29.0,5
+paired,Classical surrogate,Fourier separable K=3,0.938,0.952,0.917,0.036,0.006,43.0,5
+paired,Quantum,VQC L=1,0.92,0.932,0.871,0.06,0.023,29.0,5
+paired,Quantum,VQC L=2,0.929,0.933,0.893,0.041,0.018,50.0,5
+paired,Quantum,VQC L=3,0.948,0.946,0.927,0.019,0.007,71.0,5
+paired,Quantum,VQC L=4,0.945,0.957,0.926,0.031,0.007,92.0,5
+paired,Quantum,VQC L=6,0.945,0.953,0.928,0.025,0.005,134.0,5
+paired,Quantum,reup-full L=2,0.934,0.96,0.858,0.101,0.01,50.0,5
+paired,Quantum,reup-full L=3,0.947,0.956,0.855,0.101,0.015,71.0,5
+paired,Quantum,reup-full L=6,0.924,0.942,0.797,0.145,0.005,134.0,5
+paired,Quantum,reup-split L=2,0.92,0.928,0.92,0.008,0.009,50.0,5
+paired,Quantum,reup-split L=3,0.937,0.938,0.926,0.012,0.007,71.0,5
+paired,Quantum,reup-split L=4,0.941,0.936,0.93,0.006,0.008,92.0,5
+paired,Quantum,reup-split L=6,0.944,0.944,0.939,0.005,0.001,134.0,5
+paired,Quantum,reup-split-train L=2,0.929,0.947,0.91,0.037,0.01,78.0,5
+paired,Quantum,reup-split-train L=3,0.948,0.946,0.933,0.013,0.007,113.0,5
+paired,Quantum,reup-split-train L=4,0.943,0.951,0.899,0.053,0.019,148.0,5
+paired,Quantum,reup-split-train L=6,0.947,0.952,0.909,0.043,0.014,218.0,5
+paired,Quantum,tied VQC L=3,0.938,0.945,0.918,0.026,0.005,29.0,5
+paired,Quantum,tied VQC L=6,0.947,0.95,0.918,0.033,0.006,29.0,5
+paired,Quantum,tied reup-split-train L=10,0.934,0.941,0.889,0.052,0.01,43.0,5
+paired,Quantum,tied reup-split-train L=3,0.922,0.924,0.888,0.036,0.014,43.0,5
+paired,Quantum,tied reup-split-train L=6,0.944,0.946,0.837,0.109,0.035,43.0,5
