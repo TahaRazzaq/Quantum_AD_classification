@@ -1,0 +1,53 @@
+Traceback (most recent call last):
+  File "/opt/anaconda3/envs/Tibbling_AI/lib/python3.13/multiprocessing/resource_tracker.py", line 371, in main
+    raise ValueError(
+        f'Cannot register {name} for automatic cleanup: '
+        f'unknown resource type {rtype}')
+ValueError: Cannot register /var/folders/0k/bvbmnh2j19bfj91xh7sdwgyh0000gn/T/joblib_memmapping_folder_72329_f3b2237757984a16992ca6784bb79c9f_f834d055a78b4d3393ee966933a81563 for automatic cleanup: unknown resource type folder
+[Parallel(n_jobs=7)]: Using backend MultiprocessingBackend with 7 concurrent workers.
+[Parallel(n_jobs=7)]: Done   4 tasks      | elapsed:   26.6s
+[Parallel(n_jobs=7)]: Done  58 tasks      | elapsed:  2.9min
+[Parallel(n_jobs=7)]: Done 100 out of 100 | elapsed:  3.2min finished
+A: 100 runs in 193s
+Traceback (most recent call last):
+  File "/opt/anaconda3/envs/Tibbling_AI/lib/python3.13/multiprocessing/resource_tracker.py", line 371, in main
+    raise ValueError(
+        f'Cannot register {name} for automatic cleanup: '
+        f'unknown resource type {rtype}')
+ValueError: Cannot register /var/folders/0k/bvbmnh2j19bfj91xh7sdwgyh0000gn/T/joblib_memmapping_folder_72329_f3131dcaa7b14525a67e66df1bae4f20_d79eb69d9427419ab0001bc6d45d9919 for automatic cleanup: unknown resource type folder
+[Parallel(n_jobs=7)]: Using backend MultiprocessingBackend with 7 concurrent workers.
+[Parallel(n_jobs=7)]: Done   4 tasks      | elapsed:    8.4s
+[Parallel(n_jobs=7)]: Done  36 out of  40 | elapsed:  1.1min remaining:    7.6s
+[Parallel(n_jobs=7)]: Done  40 out of  40 | elapsed:  1.3min finished
+DG: 40 runs in 77s
+Traceback (most recent call last):
+  File "/opt/anaconda3/envs/Tibbling_AI/lib/python3.13/multiprocessing/resource_tracker.py", line 371, in main
+    raise ValueError(
+        f'Cannot register {name} for automatic cleanup: '
+        f'unknown resource type {rtype}')
+ValueError: Cannot register /var/folders/0k/bvbmnh2j19bfj91xh7sdwgyh0000gn/T/joblib_memmapping_folder_72329_616568a5d7e24923b82a94b1b322bdf3_594a5f6c415e4918b617ed95329e5474 for automatic cleanup: unknown resource type folder
+[Parallel(n_jobs=7)]: Using backend MultiprocessingBackend with 7 concurrent workers.
+[Parallel(n_jobs=7)]: Done   4 tasks      | elapsed:   15.4s
+[Parallel(n_jobs=7)]: Done  58 tasks      | elapsed:   51.6s
+[Parallel(n_jobs=7)]: Done 152 tasks      | elapsed:  1.2min
+[Parallel(n_jobs=7)]: Done 400 out of 400 | elapsed:  1.4min finished
+C: 400 runs in 87s
+done
+Traceback (most recent call last):
+  File "/opt/anaconda3/envs/Tibbling_AI/lib/python3.13/multiprocessing/resource_tracker.py", line 371, in main
+    raise ValueError(
+        f'Cannot register {name} for automatic cleanup: '
+        f'unknown resource type {rtype}')
+ValueError: Cannot register /var/folders/0k/bvbmnh2j19bfj91xh7sdwgyh0000gn/T/joblib_memmapping_folder_72329_616568a5d7e24923b82a94b1b322bdf3_594a5f6c415e4918b617ed95329e5474 for automatic cleanup: unknown resource type folder
+Traceback (most recent call last):
+  File "/opt/anaconda3/envs/Tibbling_AI/lib/python3.13/multiprocessing/resource_tracker.py", line 371, in main
+    raise ValueError(
+        f'Cannot register {name} for automatic cleanup: '
+        f'unknown resource type {rtype}')
+ValueError: Cannot register /var/folders/0k/bvbmnh2j19bfj91xh7sdwgyh0000gn/T/joblib_memmapping_folder_72329_f3131dcaa7b14525a67e66df1bae4f20_d79eb69d9427419ab0001bc6d45d9919 for automatic cleanup: unknown resource type folder
+Traceback (most recent call last):
+  File "/opt/anaconda3/envs/Tibbling_AI/lib/python3.13/multiprocessing/resource_tracker.py", line 371, in main
+    raise ValueError(
+        f'Cannot register {name} for automatic cleanup: '
+        f'unknown resource type {rtype}')
+ValueError: Cannot register /var/folders/0k/bvbmnh2j19bfj91xh7sdwgyh0000gn/T/joblib_memmapping_folder_72329_f3b2237757984a16992ca6784bb79c9f_f834d055a78b4d3393ee966933a81563 for automatic cleanup: unknown resource type folder
