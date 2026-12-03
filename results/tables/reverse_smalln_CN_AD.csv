@@ -1,0 +1,21 @@
+direction,split,model,20,40,80,160
+1.5T→3T,field_strength,MLP sklearn (73),0.846,0.846,0.862,0.889
+1.5T→3T,field_strength,QSVM fidelity r1-arctan,0.875,0.849,0.848,0.819
+1.5T→3T,field_strength,RBF-SVM,0.788,0.756,0.799,0.82
+1.5T→3T,field_strength,VQC L=3,0.797,0.784,0.842,0.808
+1.5T→3T,field_strength,logreg,0.897,0.9,0.905,0.905
+1.5T→3T,paired,MLP sklearn (73),0.903,0.918,0.932,0.924
+1.5T→3T,paired,QSVM fidelity r1-arctan,0.921,0.937,0.925,0.936
+1.5T→3T,paired,RBF-SVM,0.91,0.936,0.924,0.919
+1.5T→3T,paired,VQC L=3,0.841,0.909,0.933,0.923
+1.5T→3T,paired,logreg,0.916,0.929,0.932,0.934
+3T→1.5T,field_strength,MLP sklearn (73),0.859,0.873,0.864,0.897
+3T→1.5T,field_strength,QSVM fidelity r1-arctan,0.81,0.823,0.84,0.876
+3T→1.5T,field_strength,RBF-SVM,0.84,0.849,0.861,0.871
+3T→1.5T,field_strength,VQC L=3,0.742,0.805,0.867,0.866
+3T→1.5T,field_strength,logreg,0.88,0.88,0.892,0.902
+3T→1.5T,paired,MLP sklearn (73),0.894,0.892,0.902,0.925
+3T→1.5T,paired,QSVM fidelity r1-arctan,0.888,0.859,0.888,0.902
+3T→1.5T,paired,RBF-SVM,0.902,0.894,0.904,0.898
+3T→1.5T,paired,VQC L=3,0.84,0.791,0.912,0.92
+3T→1.5T,paired,logreg,0.905,0.902,0.911,0.914

@@ -1,0 +1,51 @@
+split,family,label,4.0,10.0,20.0,40.0
+field_strength,Classical,MLP (≈71) · full,0.857,0.847,0.853,0.865
+field_strength,Classical,MLP (≈71) · head,0.838,0.82,0.868,0.889
+field_strength,Classical,MLP (≈71) · none,0.866,0.867,0.866,0.867
+field_strength,Classical,MLP (≈71) · offset,0.882,0.886,0.89,0.89
+field_strength,Classical,RBF-SVM · augment,0.839,0.847,0.865,0.878
+field_strength,Classical,RBF-SVM · none,0.826,0.826,0.826,0.826
+field_strength,Classical,logreg target-only · target-only,0.843,0.834,0.869,0.881
+field_strength,Classical,logreg · full,0.865,0.853,0.86,0.873
+field_strength,Classical,logreg · none,0.902,0.902,0.902,0.902
+field_strength,Quantum,QSVM r1-arctan · augment,0.825,0.837,0.849,0.867
+field_strength,Quantum,QSVM r1-arctan · none,0.811,0.812,0.812,0.812
+field_strength,Quantum,QSVM r2-linear · augment,0.8,0.804,0.828,0.835
+field_strength,Quantum,QSVM r2-linear · none,0.791,0.792,0.792,0.792
+field_strength,Quantum,VQC arctan · full,0.835,0.841,0.857,0.875
+field_strength,Quantum,VQC arctan · head,0.812,0.813,0.822,0.826
+field_strength,Quantum,VQC arctan · none,0.793,0.794,0.794,0.794
+field_strength,Quantum,VQC arctan · offset,0.824,0.86,0.867,0.876
+field_strength,Quantum,VQC half · full,0.851,0.857,0.873,0.887
+field_strength,Quantum,VQC half · head,0.831,0.836,0.848,0.848
+field_strength,Quantum,VQC half · none,0.808,0.808,0.808,0.808
+field_strength,Quantum,VQC half · offset,0.845,0.86,0.876,0.889
+field_strength,Quantum,VQC sym · full,0.77,0.778,0.808,0.841
+field_strength,Quantum,VQC sym · head,0.672,0.672,0.677,0.682
+field_strength,Quantum,VQC sym · none,0.671,0.671,0.671,0.671
+field_strength,Quantum,VQC sym · offset,0.773,0.767,0.807,0.831
+paired,Classical,MLP (≈71) · full,0.927,0.919,0.921,0.925
+paired,Classical,MLP (≈71) · head,0.902,0.916,0.929,0.94
+paired,Classical,MLP (≈71) · none,0.938,0.938,0.935,0.946
+paired,Classical,MLP (≈71) · offset,0.932,0.932,0.928,0.939
+paired,Classical,RBF-SVM · augment,0.934,0.936,0.945,0.951
+paired,Classical,RBF-SVM · none,0.931,0.931,0.929,0.937
+paired,Classical,logreg target-only · target-only,0.866,0.912,0.924,0.934
+paired,Classical,logreg · full,0.901,0.914,0.932,0.94
+paired,Classical,logreg · none,0.933,0.932,0.929,0.94
+paired,Quantum,QSVM r1-arctan · augment,0.94,0.941,0.943,0.95
+paired,Quantum,QSVM r1-arctan · none,0.936,0.935,0.933,0.943
+paired,Quantum,QSVM r2-linear · augment,0.805,0.834,0.869,0.907
+paired,Quantum,QSVM r2-linear · none,0.783,0.781,0.778,0.783
+paired,Quantum,VQC arctan · full,0.903,0.919,0.928,0.933
+paired,Quantum,VQC arctan · head,0.922,0.93,0.928,0.937
+paired,Quantum,VQC arctan · none,0.925,0.926,0.924,0.931
+paired,Quantum,VQC arctan · offset,0.92,0.928,0.924,0.933
+paired,Quantum,VQC half · full,0.903,0.921,0.927,0.937
+paired,Quantum,VQC half · head,0.929,0.932,0.934,0.943
+paired,Quantum,VQC half · none,0.925,0.923,0.923,0.93
+paired,Quantum,VQC half · offset,0.923,0.932,0.93,0.943
+paired,Quantum,VQC sym · full,0.812,0.871,0.896,0.905
+paired,Quantum,VQC sym · head,0.812,0.813,0.819,0.824
+paired,Quantum,VQC sym · none,0.808,0.804,0.807,0.809
+paired,Quantum,VQC sym · offset,0.867,0.896,0.9,0.913
